@@ -1,2 +1,5 @@
 use[[:space:]]case/open-3d-viewer_2026.47.4_windows-x64/open-3d-viewer.exe filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.rvt filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
 People-Tracking/models/weights/all_dla34.pth filter=lfs diff=lfs merge=lfs -text

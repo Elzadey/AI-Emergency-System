@@ -1,0 +1,192 @@
+[
+  {
+    "video": "crowd.mp4",
+    "output_video": "crowd_output.mp4",
+    "task": "crowd",
+    "frames_processed": 513,
+    "total_frames": 513,
+    "max_count": 5,
+    "avg_count": 0.48,
+    "elapsed_sec": 139.63
+  },
+  {
+    "video": "crowd2.mp4",
+    "output_video": "crowd2_output.mp4",
+    "task": "crowd",
+    "frames_processed": 380,
+    "total_frames": 380,
+    "max_count": 18,
+    "avg_count": 12.61,
+    "elapsed_sec": 57.76
+  },
+  {
+    "video": "crowd3.mp4",
+    "output_video": "crowd3_output.mp4",
+    "task": "crowd",
+    "frames_processed": 591,
+    "total_frames": 591,
+    "max_count": 21,
+    "avg_count": 15.72,
+    "elapsed_sec": 92.84
+  },
+  {
+    "video": "crowd4.mp4",
+    "output_video": "crowd4_output.mp4",
+    "task": "crowd",
+    "frames_processed": 615,
+    "total_frames": 615,
+    "max_count": 13,
+    "avg_count": 5.61,
+    "elapsed_sec": 94.77
+  },
+  {
+    "video": "fire extinguisher.mp4",
+    "output_video": "fire extinguisher_output.mp4",
+    "task": "fire_extinguisher",
+    "frames_processed": 363,
+    "total_frames": 363,
+    "max_count": 0,
+    "avg_count": 0.0,
+    "elapsed_sec": 111.68
+  },
+  {
+    "video": "fire extinguisher2.mp4",
+    "output_video": "fire extinguisher2_output.mp4",
+    "task": "fire_extinguisher",
+    "frames_processed": 846,
+    "total_frames": 846,
+    "max_count": 0,
+    "avg_count": 0.0,
+    "elapsed_sec": 181.14
+  },
+  {
+    "video": "fire extinguisher3.mp4",
+    "output_video": "fire extinguisher3_output.mp4",
+    "task": "fire_extinguisher",
+    "frames_processed": 542,
+    "total_frames": 542,
+    "max_count": 0,
+    "avg_count": 0.0,
+    "elapsed_sec": 113.46
+  },
+  {
+    "video": "fire.mp4",
+    "output_video": "fire_output.mp4",
+    "task": "fire_smoke",
+    "frames_processed": 843,
+    "total_frames": 843,
+    "max_count": 2,
+    "avg_count": 0.44,
+    "elapsed_sec": 296.86
+  },
+  {
+    "video": "fire2.mp4",
+    "output_video": "fire2_output.mp4",
+    "task": "fire_smoke",
+    "frames_processed": 629,
+    "total_frames": 629,
+    "max_count": 1,
+    "avg_count": 0.0,
+    "elapsed_sec": 228.95
+  },
+  {
+    "video": "fire3.mp4",
+    "output_video": "fire3_output.mp4",
+    "task": "fire_smoke",
+    "frames_processed": 790,
+    "total_frames": 790,
+    "max_count": 1,
+    "avg_count": 0.17,
+    "elapsed_sec": 277.25
+  },
+  {
+    "video": "people.mp4",
+    "output_video": "people_output.mp4",
+    "task": "human_detection",
+    "frames_processed": 139,
+    "total_frames": 139,
+    "max_count": 5,
+    "avg_count": 4.16,
+    "elapsed_sec": 31.32
+  },
+  {
+    "video": "people2.mp4",
+    "output_video": "people2_output.mp4",
+    "task": "human_detection",
+    "frames_processed": 324,
+    "total_frames": 324,
+    "max_count": 8,
+    "avg_count": 5.62,
+    "elapsed_sec": 70.8
+  },
+  {
+    "video": "people3.mp4",
+    "output_video": "people3_output.mp4",
+    "task": "human_detection",
+    "frames_processed": 214,
+    "total_frames": 214,
+    "max_count": 3,
+    "avg_count": 1.98,
+    "elapsed_sec": 46.05
+  },
+  {
+    "video": "people_tracking.mp4",
+    "output_video": "people_tracking_output.mp4",
+    "task": "people_tracking",
+    "frames_processed": 511,
+    "total_frames": 511,
+    "max_count": 4,
+    "avg_count": 1.78,
+    "elapsed_sec": 47.44
+  },
+  {
+    "video": "people_tracking2.mp4",
+    "output_video": "people_tracking2_output.mp4",
+    "task": "people_tracking",
+    "frames_processed": 578,
+    "total_frames": 578,
+    "max_count": 9,
+    "avg_count": 3.9,
+    "elapsed_sec": 54.49
+  },
+  {
+    "video": "people_tracking3.mp4",
+    "output_video": "people_tracking3_output.mp4",
+    "task": "people_tracking",
+    "frames_processed": 262,
+    "total_frames": 262,
+    "max_count": 15,
+    "avg_count": 9.05,
+    "elapsed_sec": 24.36
+  },
+  {
+    "video": "people_tracking4.mp4",
+    "output_video": "people_tracking4_output.mp4",
+    "task": "people_tracking",
+    "frames_processed": 239,
+    "total_frames": 239,
+    "max_count": 15,
+    "avg_count": 10.51,
+    "elapsed_sec": 22.77
+  },
+  {
+    "video": "people_tracking5.mp4",
+    "output_video": "people_tracking5_output.mp4",
+    "task": "people_tracking",
+    "frames_processed": 351,
+    "total_frames": 351,
+    "max_count": 4,
+    "avg_count": 0.84,
+    "elapsed_sec": 32.11
+  },
+  {
+    "video": "smoke.mp4",
+    "output_video": "smoke_output.mp4",
+    "task": "fire_smoke",
+    "frames_processed": 788,
+    "total_frames": 788,
+    "max_count": 2,
+    "avg_count": 1.06,
+    "elapsed_sec": 286.65
+  }
+]
