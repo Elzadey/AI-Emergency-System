@@ -1,0 +1,108 @@
+newmtl wall
+Kd 0.86 0.86 0.9
+Ka 0.2 0.2 0.2
+
+newmtl roof
+Kd 0.4 0.4 0.45
+Ka 0.2 0.2 0.2
+
+newmtl corridor
+Kd 0.75 0.75 0.78
+Ka 0.2 0.2 0.2
+
+newmtl f_ward
+Kd 0.7 0.85 0.95
+Ka 0.2 0.2 0.2
+
+newmtl f_or
+Kd 0.6 0.85 0.7
+Ka 0.2 0.2 0.2
+
+newmtl f_icu
+Kd 0.95 0.8 0.6
+Ka 0.2 0.2 0.2
+
+newmtl f_er
+Kd 0.95 0.6 0.6
+Ka 0.2 0.2 0.2
+
+newmtl f_lobby
+Kd 0.93 0.88 0.75
+Ka 0.2 0.2 0.2
+
+newmtl f_waiting
+Kd 0.8 0.8 0.95
+Ka 0.2 0.2 0.2
+
+newmtl f_consult
+Kd 0.85 0.95 0.85
+Ka 0.2 0.2 0.2
+
+newmtl f_lab
+Kd 0.9 0.9 0.6
+Ka 0.2 0.2 0.2
+
+newmtl f_radiology
+Kd 0.75 0.75 0.9
+Ka 0.2 0.2 0.2
+
+newmtl f_pharmacy
+Kd 0.7 0.9 0.9
+Ka 0.2 0.2 0.2
+
+newmtl f_cafeteria
+Kd 0.98 0.85 0.65
+Ka 0.2 0.2 0.2
+
+newmtl f_admin
+Kd 0.85 0.85 0.85
+Ka 0.2 0.2 0.2
+
+newmtl f_stair
+Kd 0.6 0.6 0.6
+Ka 0.2 0.2 0.2
+
+newmtl f_nurse
+Kd 0.9 0.75 0.9
+Ka 0.2 0.2 0.2
+
+newmtl bed
+Kd 0.95 0.95 0.98
+Ka 0.2 0.2 0.2
+
+newmtl mattress
+Kd 0.25 0.55 0.85
+Ka 0.2 0.2 0.2
+
+newmtl optable
+Kd 0.1 0.65 0.55
+Ka 0.2 0.2 0.2
+
+newmtl desk
+Kd 0.5 0.33 0.2
+Ka 0.2 0.2 0.2
+
+newmtl chair
+Kd 0.25 0.25 0.35
+Ka 0.2 0.2 0.2
+
+newmtl counter
+Kd 0.7 0.5 0.3
+Ka 0.2 0.2 0.2
+
+newmtl stairs
+Kd 0.95 0.5 0.1
+Ka 0.2 0.2 0.2
+
+newmtl exit
+Kd 0.05 0.85 0.2
+Ka 0.2 0.2 0.2
+
+newmtl equip
+Kd 0.6 0.7 0.78
+Ka 0.2 0.2 0.2
+
+newmtl table
+Kd 0.8 0.65 0.4
+Ka 0.2 0.2 0.2
+

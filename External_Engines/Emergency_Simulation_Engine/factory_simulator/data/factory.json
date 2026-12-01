@@ -1,0 +1,137 @@
+{
+  "world": {
+    "width": 5000,
+    "height": 3000,
+    "name": "Honeywell Industrial Manufacturing Digital Twin"
+  },
+  "rooms": [
+    {
+      "id": "room_mfg_a",
+      "name": "Manufacturing Hall A",
+      "type": "manufacturing",
+      "rect": [100, 100, 1400, 900],
+      "capacity": 30
+    },
+    {
+      "id": "room_mfg_b",
+      "name": "Manufacturing Hall B",
+      "type": "manufacturing",
+      "rect": [1600, 100, 1400, 900],
+      "capacity": 30
+    },
+    {
+      "id": "room_assembly",
+      "name": "Robotic Assembly Area",
+      "type": "assembly",
+      "rect": [3100, 100, 1800, 900],
+      "capacity": 40
+    },
+    {
+      "id": "room_raw_storage",
+      "name": "Raw Material Storage",
+      "type": "storage",
+      "rect": [100, 1100, 1400, 800],
+      "capacity": 15
+    },
+    {
+      "id": "room_fin_storage",
+      "name": "Finished Goods Storage",
+      "type": "storage",
+      "rect": [1600, 1100, 1400, 800],
+      "capacity": 15
+    },
+    {
+      "id": "room_packaging",
+      "name": "Packaging & Shipping Dock",
+      "type": "packaging",
+      "rect": [3100, 1100, 1800, 800],
+      "capacity": 25
+    },
+    {
+      "id": "room_maintenance",
+      "name": "Maintenance & Tool Room",
+      "type": "maintenance",
+      "rect": [100, 2000, 800, 500],
+      "capacity": 10
+    },
+    {
+      "id": "room_electrical",
+      "name": "Electrical Switchgear Room",
+      "type": "utility",
+      "rect": [1000, 2000, 500, 500],
+      "capacity": 5
+    },
+    {
+      "id": "room_hvac",
+      "name": "HVAC & Compressor Room",
+      "type": "utility",
+      "rect": [1600, 2000, 600, 500],
+      "capacity": 5
+    },
+    {
+      "id": "room_server",
+      "name": "IT Server & Control Room",
+      "type": "control",
+      "rect": [2300, 2000, 700, 500],
+      "capacity": 8
+    },
+    {
+      "id": "room_admin",
+      "name": "Security & Administration",
+      "type": "office",
+      "rect": [3100, 2000, 1000, 500],
+      "capacity": 20
+    },
+    {
+      "id": "room_break",
+      "name": "Locker & Break Room",
+      "type": "amenity",
+      "rect": [4200, 2000, 700, 500],
+      "capacity": 20
+    }
+  ],
+  "walls": [
+    {"start": [80, 80], "end": [4920, 80], "thickness": 20, "material": "reinforced_concrete", "fire_resistance": 120},
+    {"start": [4920, 80], "end": [4920, 2520], "thickness": 20, "material": "reinforced_concrete", "fire_resistance": 120},
+    {"start": [4920, 2520], "end": [80, 2520], "thickness": 20, "material": "reinforced_concrete", "fire_resistance": 120},
+    {"start": [80, 2520], "end": [80, 80], "thickness": 20, "material": "reinforced_concrete", "fire_resistance": 120},
+    {"start": [1520, 100], "end": [1520, 1000], "thickness": 14, "material": "cinderblock", "fire_resistance": 90},
+    {"start": [3020, 100], "end": [3020, 1000], "thickness": 14, "material": "cinderblock", "fire_resistance": 90},
+    {"start": [100, 1020], "end": [4880, 1020], "thickness": 14, "material": "cinderblock", "fire_resistance": 90},
+    {"start": [1520, 1100], "end": [1520, 1900], "thickness": 14, "material": "cinderblock", "fire_resistance": 90},
+    {"start": [3020, 1100], "end": [3020, 1900], "thickness": 14, "material": "cinderblock", "fire_resistance": 90},
+    {"start": [100, 1920], "end": [4880, 1920], "thickness": 14, "material": "cinderblock", "fire_resistance": 90},
+    {"start": [920, 2000], "end": [920, 2500], "thickness": 12, "material": "firewall", "fire_resistance": 120},
+    {"start": [1520, 2000], "end": [1520, 2500], "thickness": 12, "material": "firewall", "fire_resistance": 120},
+    {"start": [2220, 2000], "end": [2220, 2500], "thickness": 12, "material": "drywall", "fire_resistance": 60},
+    {"start": [3020, 2000], "end": [3020, 2500], "thickness": 12, "material": "drywall", "fire_resistance": 60},
+    {"start": [4120, 2000], "end": [4120, 2500], "thickness": 12, "material": "drywall", "fire_resistance": 60}
+  ],
+  "doors": [
+    {"id": "door_mfg_a_south", "pos": [800, 1020], "width": 120, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_mfg_a"]},
+    {"id": "door_mfg_b_south", "pos": [2300, 1020], "width": 120, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_mfg_b"]},
+    {"id": "door_assembly_south", "pos": [4000, 1020], "width": 140, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_assembly"]},
+    {"id": "door_raw_north", "pos": [800, 1020], "width": 120, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_raw_storage"]},
+    {"id": "door_fin_north", "pos": [2300, 1020], "width": 120, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_fin_storage"]},
+    {"id": "door_raw_south", "pos": [800, 1920], "width": 120, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_raw_storage"]},
+    {"id": "door_fin_south", "pos": [2300, 1920], "width": 120, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_fin_storage"]},
+    {"id": "door_pack_south", "pos": [4000, 1920], "width": 140, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_packaging"]},
+    {"id": "door_mfg_a_east", "pos": [1520, 500], "width": 20, "height": 100, "open": true, "locked": false, "fire_rating": 90, "room_ids": ["room_mfg_a", "room_mfg_b"]},
+    {"id": "door_mfg_b_east", "pos": [3020, 500], "width": 20, "height": 100, "open": true, "locked": false, "fire_rating": 90, "room_ids": ["room_mfg_b", "room_assembly"]},
+    {"id": "door_raw_east", "pos": [1520, 1500], "width": 20, "height": 100, "open": true, "locked": false, "fire_rating": 90, "room_ids": ["room_raw_storage", "room_fin_storage"]},
+    {"id": "door_fin_east", "pos": [3020, 1500], "width": 20, "height": 100, "open": true, "locked": false, "fire_rating": 90, "room_ids": ["room_fin_storage", "room_packaging"]},
+    {"id": "door_maint_north", "pos": [500, 1920], "width": 90, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_maintenance"]},
+    {"id": "door_elec_north", "pos": [1250, 1920], "width": 90, "height": 20, "open": false, "locked": true, "fire_rating": 120, "room_ids": ["room_electrical"]},
+    {"id": "door_hvac_north", "pos": [1900, 1920], "width": 90, "height": 20, "open": true, "locked": false, "fire_rating": 90, "room_ids": ["room_hvac"]},
+    {"id": "door_server_north", "pos": [2650, 1920], "width": 90, "height": 20, "open": false, "locked": true, "fire_rating": 120, "room_ids": ["room_server"]},
+    {"id": "door_admin_north", "pos": [3600, 1920], "width": 100, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_admin"]},
+    {"id": "door_break_north", "pos": [4550, 1920], "width": 90, "height": 20, "open": true, "locked": false, "fire_rating": 60, "room_ids": ["room_break"]}
+  ],
+  "exits": [
+    {"id": "exit_west", "name": "Emergency Exit West (North-West)", "pos": [80, 500], "width": 20, "height": 120, "assembly_point": [10, 500]},
+    {"id": "exit_north", "name": "Main Entrance North Gate", "pos": [2500, 80], "width": 160, "height": 20, "assembly_point": [2500, 10]},
+    {"id": "exit_east", "name": "Emergency Exit East (North-East)", "pos": [4920, 500], "width": 20, "height": 120, "assembly_point": [4990, 500]},
+    {"id": "exit_south_dock", "name": "Loading Dock South Exit", "pos": [4000, 2520], "width": 200, "height": 20, "assembly_point": [4000, 2590]},
+    {"id": "exit_south_maint", "name": "South Maintenance Exit", "pos": [500, 2520], "width": 100, "height": 20, "assembly_point": [500, 2590]}
+  ]
+}

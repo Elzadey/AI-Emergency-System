@@ -1,0 +1,49 @@
+{
+  "fire_sensors": [
+    {"id": "fs_mfg_a_1", "pos": [400, 300], "room": "room_mfg_a", "esp32_node": "esp_node_01"},
+    {"id": "fs_mfg_a_2", "pos": [1200, 300], "room": "room_mfg_a", "esp32_node": "esp_node_01"},
+    {"id": "fs_mfg_b_1", "pos": [2000, 300], "room": "room_mfg_b", "esp32_node": "esp_node_02"},
+    {"id": "fs_mfg_b_2", "pos": [2700, 300], "room": "room_mfg_b", "esp32_node": "esp_node_02"},
+    {"id": "fs_assembly_1", "pos": [3500, 300], "room": "room_assembly", "esp32_node": "esp_node_03"},
+    {"id": "fs_raw_storage", "pos": [700, 1500], "room": "room_raw_storage", "esp32_node": "esp_node_04"},
+    {"id": "fs_fin_storage", "pos": [2300, 1500], "room": "room_fin_storage", "esp32_node": "esp_node_05"},
+    {"id": "fs_elec_room", "pos": [1250, 2250], "room": "room_electrical", "esp32_node": "esp_node_06"},
+    {"id": "fs_server_room", "pos": [2650, 2250], "room": "room_server", "esp32_node": "esp_node_06"}
+  ],
+  "smoke_sensors": [
+    {"id": "ss_mfg_a", "pos": [800, 500], "room": "room_mfg_a", "esp32_node": "esp_node_01"},
+    {"id": "ss_mfg_b", "pos": [2300, 500], "room": "room_mfg_b", "esp32_node": "esp_node_02"},
+    {"id": "ss_assembly", "pos": [4000, 500], "room": "room_assembly", "esp32_node": "esp_node_03"},
+    {"id": "ss_raw_storage", "pos": [800, 1300], "room": "room_raw_storage", "esp32_node": "esp_node_04"},
+    {"id": "ss_fin_storage", "pos": [2300, 1300], "room": "room_fin_storage", "esp32_node": "esp_node_05"},
+    {"id": "ss_packaging", "pos": [4000, 1500], "room": "room_packaging", "esp32_node": "esp_node_03"},
+    {"id": "ss_elec", "pos": [1100, 2200], "room": "room_electrical", "esp32_node": "esp_node_06"},
+    {"id": "ss_hvac", "pos": [1800, 2200], "room": "room_hvac", "esp32_node": "esp_node_06"},
+    {"id": "ss_server", "pos": [2500, 2200], "room": "room_server", "esp32_node": "esp_node_06"},
+    {"id": "ss_admin", "pos": [3500, 2200], "room": "room_admin", "esp32_node": "esp_node_07"}
+  ],
+  "temp_sensors": [
+    {"id": "ts_mfg_a", "pos": [800, 700], "room": "room_mfg_a", "esp32_node": "esp_node_01"},
+    {"id": "ts_mfg_b", "pos": [2300, 700], "room": "room_mfg_b", "esp32_node": "esp_node_02"},
+    {"id": "ts_assembly", "pos": [4000, 700], "room": "room_assembly", "esp32_node": "esp_node_03"},
+    {"id": "ts_raw_storage", "pos": [800, 1700], "room": "room_raw_storage", "esp32_node": "esp_node_04"},
+    {"id": "ts_fin_storage", "pos": [2300, 1700], "room": "room_fin_storage", "esp32_node": "esp_node_05"},
+    {"id": "ts_elec", "pos": [1350, 2200], "room": "room_electrical", "esp32_node": "esp_node_06"},
+    {"id": "ts_server", "pos": [2800, 2200], "room": "room_server", "esp32_node": "esp_node_06"}
+  ],
+  "esp32_nodes": [
+    {"id": "esp_node_01", "name": "ESP32-Zone1-MfgA", "pos": [800, 80], "status": "ONLINE", "ip": "192.168.1.101"},
+    {"id": "esp_node_02", "name": "ESP32-Zone2-MfgB", "pos": [2300, 80], "status": "ONLINE", "ip": "192.168.1.102"},
+    {"id": "esp_node_03", "name": "ESP32-Zone3-Assembly", "pos": [4000, 80], "status": "ONLINE", "ip": "192.168.1.103"},
+    {"id": "esp_node_04", "name": "ESP32-Zone4-RawStore", "pos": [800, 1020], "status": "ONLINE", "ip": "192.168.1.104"},
+    {"id": "esp_node_05", "name": "ESP32-Zone5-FinStore", "pos": [2300, 1020], "status": "ONLINE", "ip": "192.168.1.105"},
+    {"id": "esp_node_06", "name": "ESP32-Zone6-Utility", "pos": [1520, 1920], "status": "ONLINE", "ip": "192.168.1.106"},
+    {"id": "esp_node_07", "name": "ESP32-Zone7-Admin", "pos": [3500, 1920], "status": "ONLINE", "ip": "192.168.1.107"}
+  ],
+  "led_strips": [
+    {"id": "led_strip_north", "corridor": "North Internal Corridor", "start_pos": [100, 1050], "end_pos": [4900, 1050], "spacing": 35, "mode": "OFF"},
+    {"id": "led_strip_spine", "corridor": "Central Spine Internal Corridor", "start_pos": [100, 1960], "end_pos": [4900, 1960], "spacing": 35, "mode": "OFF"},
+    {"id": "led_strip_mfg_ab_gap", "corridor": "Inter-Hall A-B Internal Corridor", "start_pos": [1560, 100], "end_pos": [1560, 2500], "spacing": 35, "mode": "OFF"},
+    {"id": "led_strip_mfg_b_assembly_gap", "corridor": "Inter-Hall B-Assembly Internal Corridor", "start_pos": [3060, 100], "end_pos": [3060, 2500], "spacing": 35, "mode": "OFF"}
+  ]
+}

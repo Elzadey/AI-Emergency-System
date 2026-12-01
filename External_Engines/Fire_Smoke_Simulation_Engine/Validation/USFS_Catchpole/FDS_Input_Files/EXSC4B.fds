@@ -1,0 +1,61 @@
+&HEAD CHID='EXSC4B', TITLE='Catchpole simulation using Lagrangian particles' /
+
+&TIME T_END=140.0 /
+
+&WIND SPEED=1.34 /
+
+&OBST XB=-1.0,-0.9,-1.5,1.5,0.0,0.152 /  Baffle upstream of fire
+
+&OBST XB= 0.0, 8.0,-0.5,-0.5, 0.0, 0.152 /  Rails on both sides of vegetation, matching height of vegetation
+&OBST XB= 0.0, 8.0, 0.5, 0.5, 0.0, 0.152 /
+
+&CATF OTHER_FILES='common_inputs.txt' /
+
+&SURF ID                   = 'Coarse Excelsior'
+      MATL_ID              = 'Dry Coarse Excelsior'
+      MOISTURE_CONTENT     = 0.05
+      SURFACE_VOLUME_RATIO = 3092
+      LENGTH               = 0.02
+      GEOMETRY             = 'CYLINDRICAL' /
+
+&PART ID             = 'Coarse Excelsior' 
+      DRAG_COEFFICIENT = 2.8
+      COLOR          = 'GREEN'
+      SURF_ID        = 'Coarse Excelsior' 
+      QUANTITIES     = 'PARTICLE TEMPERATURE','PARTICLE MASS'
+      STATIC         = .TRUE. /
+
+&INIT PART_ID              = 'Coarse Excelsior'
+      XB                   = 0.0,8.0,-0.5,0.5,0,0.152
+      N_PARTICLES_PER_CELL = 1
+      CELL_CENTERED        = .TRUE.
+      MASS_PER_VOLUME      = 3.98
+      DRY                  = T /
+
+&SURF ID='IGN FIRE', HRRPUA=800., RAMP_Q='RAMPFIRE', COLOR='RED' /
+
+&RAMP ID='RAMPFIRE',T= 0., F=0.0 /
+&RAMP ID='RAMPFIRE',T= 1., F=1.0 /
+&RAMP ID='RAMPFIRE',T=60.0, F=1.0 /
+&RAMP ID='RAMPFIRE',T=61.0, F=0.0 /
+
+&VENT XB=-0.05,0.05,-0.5,0.5,0,0, SURF_ID='IGN FIRE' /
+
+&DEVC ID='xT', QUANTITY='TEMPERATURE', PART_ID='Coarse Excelsior', SPATIAL_STATISTIC='MAXLOC X', XB=0,8,-0.1,0.1,0,0.152, 
+      SETPOINT=7.8, LATCH=F, TEMPORAL_STATISTIC='SMOOTHED', SMOOTHING_TIME=1/
+&DEVC ID='x',QUANTITY='CONTROL VALUE',CTRL_ID='x proc'/
+&DEVC ID='flag val',QUANTITY='CONTROL',CTRL_ID='flag'/
+ 
+! Use HRR to set x to zero when fire goes out
+&DEVC ID='t', XYZ=0,0,0, QUANTITY='TIME', OUTPUT=F, SETPOINT=61.0/
+&DEVC ID='HRR', QUANTITY='HRRPUV', XB=-1.,9.,-1.5,1.5,0.,3., SPATIAL_STATISTIC='VOLUME INTEGRAL',
+      OUTPUT=F, SETPOINT=0.1, LATCH=F, TRIP_DIRECTION=-1/
+&CTRL ID='flag', FUNCTION_TYPE='ALL', INPUT_ID='t','HRR',INITIAL_STATE=T/
+&CTRL ID='x proc',FUNCTION_TYPE='MULTIPLY',INPUT_ID='xT','flag val'/
+ 
+! Stop simulation if fire reaches plot edge
+&CTRL ID='kill', FUNCTION_TYPE='ALL', INPUT_ID='t','xT'/
+&CTRL FUNCTION_TYPE='KILL', INPUT_ID='kill' /
+
+&TAIL /
+

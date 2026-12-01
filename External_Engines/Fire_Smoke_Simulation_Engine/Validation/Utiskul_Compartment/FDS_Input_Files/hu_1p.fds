@@ -1,0 +1,23 @@
+&HEAD CHID='hu_1p', TITLE='Hu et al. IAFSS (2005) compartment fire Case 1 prescribed mass loss rate'/
+
+&TIME T_END=350./
+
+&VENT XB=0.40,0.40,-0.20,0.20,0.00,0.4, SURF_ID='OPEN' /
+&OBST XB=0.20,0.22,-0.20,0.20,0.00,0.4 /
+&HOLE XB=0.19,0.23,-0.20,0.20,0.37,0.4 /
+&HOLE XB=0.19,0.23,-0.20,0.20,0.0,0.03 /
+
+&VENT XB=-0.0475,0.0475,-0.0475,0.0475,0.00,0.00, XYZ=0,0,0, RADIUS=0.0475, SPREAD_RATE=1000., SURF_ID='FIRE', COLOR='RED'/
+
+&SURF ID='FIRE', SPEC_ID(1)='N-HEPTANE', MASS_FLUX(1)=0.02, RAMP_MF(1)='case1'/
+
+&RAMP ID='case1' T=  0, F=0.0 /
+&RAMP ID='case1' T= 10, F=0.6 /
+&RAMP ID='case1' T= 70, F=1.0 /
+&RAMP ID='case1' T=250, F=1.0 /
+&RAMP ID='case1' T=280, F=0.75/
+&RAMP ID='case1' T=350, F=0.0 /
+
+&CATF OTHER_FILES='common_properties.txt' /
+
+&TAIL /

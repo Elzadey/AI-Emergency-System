@@ -1,0 +1,28 @@
+{
+  "machines": [
+    {"id": "cnc_01", "name": "5-Axis CNC Milling Station 01", "type": "CNC", "rect": [250, 200, 220, 160], "flammable": true, "power_on": true, "temperature": 38.5, "room": "room_mfg_a"},
+    {"id": "cnc_02", "name": "5-Axis CNC Milling Station 02", "type": "CNC", "rect": [550, 200, 220, 160], "flammable": true, "power_on": true, "temperature": 40.0, "room": "room_mfg_a"},
+    {"id": "lathe_01", "name": "Precision Lathe Station 01", "type": "Lathe", "rect": [850, 200, 180, 140], "flammable": true, "power_on": true, "temperature": 36.0, "room": "room_mfg_a"},
+    {"id": "drill_01", "name": "Multi-Spindle Drill Press", "type": "Drill", "rect": [1100, 200, 160, 140], "flammable": false, "power_on": true, "temperature": 32.0, "room": "room_mfg_a"},
+    {"id": "cnc_03", "name": "Heavy Duty CNC Router 03", "type": "CNC", "rect": [1750, 200, 240, 180], "flammable": true, "power_on": true, "temperature": 42.0, "room": "room_mfg_b"},
+    {"id": "cnc_04", "name": "Heavy Duty CNC Router 04", "type": "CNC", "rect": [2100, 200, 240, 180], "flammable": true, "power_on": true, "temperature": 41.5, "room": "room_mfg_b"},
+    {"id": "laser_cutter", "name": "Fiber Laser Cutting Cell", "type": "Laser", "rect": [2500, 200, 300, 200], "flammable": true, "power_on": true, "temperature": 55.0, "room": "room_mfg_b"},
+    {"id": "robot_arm_01", "name": "ABB Welding Robot Arm Alpha", "type": "Robot Arm", "rect": [3300, 200, 180, 180], "flammable": false, "power_on": true, "temperature": 45.0, "room": "room_assembly"},
+    {"id": "robot_arm_02", "name": "KUKA Assembly Robot Arm Beta", "type": "Robot Arm", "rect": [3700, 200, 180, 180], "flammable": false, "power_on": true, "temperature": 44.0, "room": "room_assembly"},
+    {"id": "conveyor_main", "name": "Automated Main Assembly Conveyor", "type": "Conveyor", "rect": [3200, 500, 1500, 120], "flammable": true, "power_on": true, "temperature": 28.0, "room": "room_assembly"},
+    {"id": "pack_machine_01", "name": "Automatic Pallet Wrapper Unit", "type": "Packaging Machine", "rect": [3300, 1250, 300, 220], "flammable": true, "power_on": true, "temperature": 30.0, "room": "room_packaging"},
+    {"id": "pack_machine_02", "name": "Box Sealing & Labeling Station", "type": "Packaging Machine", "rect": [3750, 1250, 280, 200], "flammable": true, "power_on": true, "temperature": 29.0, "room": "room_packaging"},
+    {"id": "dock_crane", "name": "Overhead Loading Crane", "type": "Crane", "rect": [4200, 1200, 400, 250], "flammable": false, "power_on": true, "temperature": 35.0, "room": "room_packaging"},
+    {"id": "transformer_01", "name": "Main Electrical Transformer T1", "type": "Transformer", "rect": [1080, 2100, 340, 300], "flammable": true, "power_on": true, "temperature": 68.0, "room": "room_electrical"},
+    {"id": "hvac_unit_01", "name": "Industrial Chiller Unit C1", "type": "HVAC", "rect": [1680, 2100, 440, 300], "flammable": false, "power_on": true, "temperature": 32.0, "room": "room_hvac"},
+    {"id": "server_rack_cluster", "name": "Blade Server Rack Cluster", "type": "Server Racks", "rect": [2380, 2100, 520, 280], "flammable": true, "power_on": true, "temperature": 48.0, "room": "room_server"}
+  ],
+  "storage_racks": [
+    {"id": "rack_raw_01", "name": "Sheet Metal Storage Rack 1", "rect": [200, 1200, 1200, 100], "material": "steel", "contents": "Steel & Aluminum Plates", "flammability": "low", "room": "room_raw_storage"},
+    {"id": "rack_raw_02", "name": "Polymer Stock Storage Rack 2", "rect": [200, 1400, 1200, 100], "material": "polymer", "contents": "ABS Plastic Stock", "flammability": "high", "room": "room_raw_storage"},
+    {"id": "rack_raw_03", "name": "Chemical & Lubricant Storage Rack 3", "rect": [200, 1600, 1200, 100], "material": "steel", "contents": "Coolant & Machine Oils", "flammability": "extreme", "room": "room_raw_storage"},
+    {"id": "rack_fin_01", "name": "Finished Pallet Rack A", "rect": [1700, 1200, 1200, 120], "material": "wood_pallets", "contents": "Finished HVAC Units", "flammability": "medium", "room": "room_fin_storage"},
+    {"id": "rack_fin_02", "name": "Finished Pallet Rack B", "rect": [1700, 1450, 1200, 120], "material": "wood_pallets", "contents": "Control Panels & Sensors", "flammability": "medium", "room": "room_fin_storage"},
+    {"id": "rack_fin_03", "name": "Finished Pallet Rack C", "rect": [1700, 1700, 1200, 100], "material": "cardboard_boxes", "contents": "Boxed Spares", "flammability": "high", "room": "room_fin_storage"}
+  ]
+}

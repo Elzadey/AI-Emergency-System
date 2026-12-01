@@ -1,0 +1,263 @@
+name: Build CI wheels
+on:
+  schedule:
+    # Runs at 02:00 a.m. each Sunday
+    - cron: '00 2 * * 0'
+  push:
+    branches:
+      - master
+      - rls-*
+  pull_request:
+    branches:
+      - master
+      - rls-*
+  release:
+    types: [published]
+    branches:
+      - master
+      - rls-*
+permissions:
+  contents: read
+env:
+  # Python of every job in this workflow that is not a wheel build (the
+  # wheel and wheel-test matrices name their own).
+  PYTHON_VERSION: "3.14"
+
+jobs:
+  checks:
+    name: Check Format
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install dependencies
+        run: pip install pre-commit
+      # Tool versions are pinned in .pre-commit-config.yaml, the same ones the local hooks use.
+      - name: Run checks
+        run: pre-commit run --all-files --show-diff-on-failure
+  tidy:
+    name: Check clang-tidy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install dependencies
+        run: pip install pytest clang-tidy==23.1.4 clang-include-cleaner==23.1.4
+      - name: Run clang-tidy
+        run: ./scripts/ci/check_tidy.sh
+  tests:
+    name: Run tests [${{ matrix.toolchain.cxx }}]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        toolchain: [{cc: clang, cxx: clang++}, {cc: gcc, cxx: g++}]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+      # 3.14: `ninja tests` runs the jupedsim.org/tools tests, whose package
+      # requires Python >= 3.14.
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: install rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Build & test with ${{ matrix.toolchain.cc }} / ${{ matrix.toolchain.cxx }}
+        env:
+          CC: ${{ matrix.toolchain.cc }}
+          CXX: ${{ matrix.toolchain.cxx }}
+        run: ./scripts/ci/gh_build_linux.sh
+  build_sdist:
+    name: Build sdist
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+      - uses: actions/setup-python@v7
+        name: Install Python
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install dependencies
+        run: python -m pip install build
+      - name: Build sdist
+        run: |
+          python -m build -s
+      - name: Upload sdist
+        uses: actions/upload-artifact@v7
+        with:
+          name: python-packages-sdist
+          path: dist/jupedsim-*.tar.gz
+          if-no-files-found: error
+  build_wheels:
+    name: Build wheels on ${{ matrix.os }} for ${{ matrix.cibw_archs }}
+    runs-on: ${{ matrix.os }}
+    env:
+      CIBW_MANYLINUX_X86_64_IMAGE: manylinux_2_34
+      CIBW_SKIP: "*musllinux*"
+      MACOSX_DEPLOYMENT_TARGET: 15.4
+      # Install Rust inside the build container before building the wheel
+      CIBW_BEFORE_ALL_LINUX: "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain stable"
+      CIBW_ENVIRONMENT_LINUX: 'PATH="$HOME/.cargo/bin:$PATH"'
+      # The Visual Studio generator only builds in parallel when asked to
+      CIBW_ENVIRONMENT_WINDOWS: CMAKE_BUILD_PARALLEL_LEVEL=4
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            cibw_archs: "x86_64"
+            cibw_build: "cp312-*"
+          - os: ubuntu-latest
+            cibw_archs: "x86_64"
+            cibw_build: "cp313-*"
+          - os: ubuntu-latest
+            cibw_archs: "x86_64"
+            cibw_build: "cp314-*"
+          - os: windows-latest
+            cibw_archs: "auto64"
+            cibw_build: "cp312-*"
+          - os: windows-latest
+            cibw_archs: "auto64"
+            cibw_build: "cp313-*"
+          - os: windows-latest
+            cibw_archs: "auto64"
+            cibw_build: "cp314-*"
+          # x86_64 wheels are built natively: stub generation imports the built
+          # module, which a cross build on arm64 runners cannot do.
+          # macos-15-intel is the last x86_64 macOS image and is available
+          # until August 2027 (https://github.com/actions/runner-images/issues/13045).
+          - os: macos-15-intel
+            cibw_archs: "x86_64"
+            cibw_build: "cp312-*"
+          - os: macos-15-intel
+            cibw_archs: "x86_64"
+            cibw_build: "cp313-*"
+          - os: macos-15-intel
+            cibw_archs: "x86_64"
+            cibw_build: "cp314-*"
+          - os: macos-15
+            cibw_archs: "arm64"
+            cibw_build: "cp312-*"
+          - os: macos-15
+            cibw_archs: "arm64"
+            cibw_build: "cp313-*"
+          - os: macos-15
+            cibw_archs: "arm64"
+            cibw_build: "cp314-*"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+      - name: Install Rust toolchain Windows
+        if: runner.os == 'Windows'
+        uses: dtolnay/rust-toolchain@stable
+      - name: Install Rust toolchain MacOS
+        if: runner.os == 'macOS'
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-apple-darwin,aarch64-apple-darwin
+      - name: Build wheels for CPython ${{ matrix.cibw_build }} on ${{ matrix.cibw_archs }}
+        uses: pypa/cibuildwheel@v4.3.5
+        env:
+          CIBW_BUILD: ${{ matrix.cibw_build }}
+          CIBW_ARCHS: ${{ matrix.cibw_archs }}
+          # Early smoke test: the wheel loads and ships a stub for every native module
+          CIBW_TEST_COMMAND: python {project}/scripts/ci/check_wheel_stubs.py
+      - name: Extract Python Version (Unix/Mac)
+        shell: bash
+        run: echo "PYTHON_VERSION=$(echo ${{ matrix.cibw_build }} | cut -d'-' -f1)" >> $GITHUB_ENV
+        if: runner.os != 'Windows'
+      - name: Extract Python Version (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $pythonVersion = "${{ matrix.cibw_build }}" -split '-' | Select-Object -First 1
+          $pythonVersion = $pythonVersion.Trim()
+          echo "PYTHON_VERSION=$pythonVersion" | Out-File -Append -FilePath $env:GITHUB_ENV
+      - uses: actions/upload-artifact@v7
+        with:
+          name: python-packages-${{ matrix.os }}-${{ matrix.cibw_archs }}-${{ env.PYTHON_VERSION }}
+          path: ./wheelhouse/*.whl
+          if-no-files-found: error
+  test-wheels:
+    name: Test wheel on ${{ matrix.os }} with Python ${{ matrix.python-version }}
+    needs: [build_wheels]
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-15, macos-26, macos-15-intel, macos-26-intel]
+        python-version: ["3.12", "3.13", "3.14"]
+    steps:
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Download packages
+        uses: actions/download-artifact@v8
+        with:
+          pattern: python-packages-*
+          merge-multiple: true
+          path: dist
+      - name: Install wheel
+        run: |
+          python -m pip install -U pip
+          python -m pip install --find-links=dist jupedsim
+      - name: Check installation
+        run: |
+          python -c "import jupedsim; print(jupedsim.__version__)"
+  test-sdist:
+    name: Test sdist install
+    needs: [build_sdist]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: install rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+      - name: Download packages
+        uses: actions/download-artifact@v8
+        with:
+          pattern: python-packages-*
+          merge-multiple: true
+          path: dist
+      - name: Install wheel
+        run: |
+          python -m pip install -U pip
+          python -m pip install dist/jupedsim*.tar.gz
+      - name: Check installation
+        run: |
+          python -c "import jupedsim; print(jupedsim.__version__)"
+  pypi-publish:
+    needs: [test-wheels, test-sdist]
+    if: ${{ github.event_name == 'release' && github.event.action == 'published' }}
+    name: Publish to PyPI
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      id-token: write
+    steps:
+      # retrieve your distributions here
+      - name: Download packages
+        uses: actions/download-artifact@v8
+        with:
+          pattern: python-packages-*
+          merge-multiple: true
+          path: dist
+      - name: Publish package distributions to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1

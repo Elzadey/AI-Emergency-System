@@ -1,0 +1,486 @@
+# SPDX-License-Identifier: LGPL-3.0-or-later
+
+import re
+from dataclasses import dataclass
+
+import jupedsim as jps
+import pytest
+import shapely
+
+
+########### Helper functions and fixtures ###########
+def rectangle(p1: tuple[float, float], p2: tuple[float, float]):
+    return [p1, (p1[0], p2[1]), p2, (p2[0], p1[1])]
+
+
+@dataclass
+class TwoFloors:
+    surface: jps.GeometryBuilder
+    ground_floor: int
+    upper_floor: int
+    ground_conn_edge = ((5, 0), (5, 5))
+    upper_conn_edge = ((10, 0), (10, 5))
+
+    def add_stairs(self):
+        return self.surface.connect_regions(
+            from_region=self.ground_floor,
+            from_edge=self.ground_conn_edge,
+            to_region=self.upper_floor,
+            to_edge=self.upper_conn_edge,
+        )
+
+
+@pytest.fixture
+def two_floors():
+    builder = jps.GeometryBuilder()
+    ground_floor = builder.add_region(
+        boundary=rectangle((0, 0), (5, 5)), height=0.0
+    )
+    upper_floor = builder.add_region(
+        boundary=rectangle((10, 0), (15, 5)), height=3.0
+    )
+    return TwoFloors(builder, ground_floor, upper_floor)
+
+
+########### Error cases: Add Region ###########
+@pytest.mark.parametrize(
+    "boundary, holes",
+    [
+        pytest.param([(0, 0), (1, 1)], [], id="boundary"),
+        pytest.param(rectangle((0, 0), (1, 1)), [[(0, 0), (1, 1)]], id="hole"),
+    ],
+)
+def test_add_region_too_few_points(boundary, holes):
+    builder = jps.GeometryBuilder()
+    with pytest.raises(
+        jps.SimulationError, match="Invalid polygon provided to add_region"
+    ):
+        builder.add_region(boundary=boundary, holes=holes, height=0.0)
+
+
+@pytest.mark.parametrize(
+    "boundary, holes",
+    [
+        pytest.param([(0, 0), (1, 1), (1, 2), (1, 1)], [], id="no-area"),
+        pytest.param([(0, 0), (1, 1), (0, 1), (1, 0)], [], id="bowtie"),
+        pytest.param(
+            [(0, 0), (4, 0), (4, 4), (3, 4), (2, 0), (1, 4), (0, 4)],
+            [],
+            id="boundary-vertex-on-own-edge",
+        ),
+        pytest.param(
+            [(0, 0), (0, 0), (1, 0), (1, 1)],
+            [],
+            id="duplicated-point-in-boundary",
+        ),
+        pytest.param(
+            rectangle((-1, -1), (2, 2)),
+            [[(0, 0), (0, 0), (1, 0), (1, 1)]],
+            id="duplicated-point-in-hole",
+        ),
+    ],
+)
+def test_add_region_not_simple(boundary, holes):
+    builder = jps.GeometryBuilder()
+    with pytest.raises(
+        jps.SimulationError, match="Invalid polygon provided to add_region"
+    ):
+        builder.add_region(boundary=boundary, holes=holes, height=0.0)
+
+
+def test_overlapping_geometry():
+    builder = jps.GeometryBuilder()
+    id_0 = builder.add_region(boundary=rectangle((0, 0), (10, 10)), height=0.0)
+    with pytest.raises(
+        jps.SimulationError, match=f"New region overlaps with region {id_0.id}"
+    ):
+        builder.add_region(boundary=rectangle((5, 5), (15, 15)), height=0.0)
+
+
+def test_touching_polygons():
+    builder = jps.GeometryBuilder()
+    id_0 = builder.add_region(boundary=rectangle((0, 0), (1, 1)), height=0.0)
+    with pytest.raises(
+        jps.SimulationError, match=f"New region touches region {id_0.id}"
+    ):
+        builder.add_region(boundary=rectangle((1, 1), (3, 3)), height=0.0)
+
+
+@pytest.mark.parametrize(
+    "boundary, holes",
+    [
+        pytest.param(
+            rectangle((0, 0), (3, 3)),
+            [[(1, 0), (1, 1), (2, 1)]],
+            id="hole-on-boundary-edge",
+        ),
+        pytest.param(
+            rectangle((0, 0), (3, 3)),
+            [rectangle((0, 0), (3, 3))],
+            id="hole-equal-to-boundary",
+        ),
+        pytest.param(
+            rectangle((0, 0), (3, 3)),
+            [rectangle((5, 5), (7, 7))],
+            id="hole-outside-boundary",
+        ),
+        pytest.param(
+            rectangle((0, 0), (3, 3)),
+            [rectangle((2, 1), (5, 2))],
+            id="hole-crosses-boundary",
+        ),
+        pytest.param(
+            rectangle((0, 0), (10, 10)),
+            [rectangle((1, 1), (9, 9)), rectangle((3, 3), (5, 5))],
+            id="hole-inside-hole",
+        ),
+        pytest.param(
+            rectangle((0, 0), (10, 10)),
+            [rectangle((1, 1), (3, 3)), rectangle((1, 1), (3, 3))],
+            id="identical-holes",
+        ),
+        pytest.param(
+            rectangle((0, 0), (10, 10)),
+            [rectangle((1, 1), (3, 3)), rectangle((2, 2), (4, 4))],
+            id="holes-cross-each-other",
+        ),
+    ],
+)
+def test_add_region_invalid_holes(boundary, holes):
+    builder = jps.GeometryBuilder()
+    with pytest.raises(
+        jps.SimulationError, match="Holes must lie strictly inside the boundary"
+    ):
+        builder.add_region(boundary=boundary, holes=holes, height=0.0)
+
+
+@pytest.mark.parametrize(
+    "boundary, holes",
+    [
+        pytest.param(
+            rectangle((0, 0), (3, 3)),
+            [[(0, 0), (1, 1), (2, 1)]],
+            id="hole-at-boundary-corner",
+        ),
+        pytest.param(
+            rectangle((0, 0), (10, 10)),
+            [rectangle((1, 1), (3, 3)), rectangle((3, 3), (4, 4))],
+            id="holes-touch-at-corner",
+        ),
+    ],
+)
+def test_add_region_holes_touching_at_a_vertex(boundary, holes):
+    builder = jps.GeometryBuilder()
+    with pytest.raises(jps.SimulationError, match="come closer than"):
+        builder.add_region(boundary=boundary, holes=holes, height=0.0)
+
+
+def test_gets_region_after_error_and_can_build():
+    builder = jps.GeometryBuilder()
+    polygon = [(0, 0), (1, 1), (0, 1), (1, 0)]
+    with pytest.raises(
+        jps.SimulationError, match="Invalid polygon provided to add_region"
+    ):
+        builder.add_region(boundary=polygon, height=0.0)
+    region = builder.add_region(boundary=rectangle((0, 0), (1, 1)), height=0.0)
+    assert region.id == 0
+    builder.build()
+
+
+########### Error cases: Connect Regions ###########
+def test_connect_with_a_region_of_another_builder(two_floors):
+    other = jps.GeometryBuilder().add_region(
+        boundary=rectangle((0, 0), (1, 1)), height=0.0, name="other"
+    )
+    with pytest.raises(
+        jps.SimulationError,
+        match=r"Region 0 \(other\) belongs to another GeometryBuilder",
+    ):
+        two_floors.surface.connect_regions(
+            from_region=other,
+            from_edge=two_floors.ground_conn_edge,
+            to_region=two_floors.upper_floor,
+            to_edge=two_floors.upper_conn_edge,
+        )
+
+
+def test_connect_same_region(two_floors):
+    with pytest.raises(jps.SimulationError, match="may not be the same region"):
+        two_floors.surface.connect_regions(
+            from_region=two_floors.ground_floor,
+            from_edge=((0, 0), (0, 5)),
+            to_region=two_floors.ground_floor,
+            to_edge=two_floors.ground_conn_edge,
+        )
+
+
+def test_connect_with_nonexisting_point(two_floors):
+    with pytest.raises(
+        jps.SimulationError,
+        match=f"is not an edge of region {two_floors.upper_floor.id}",
+    ):
+        two_floors.surface.connect_regions(
+            from_region=two_floors.ground_floor,
+            from_edge=two_floors.ground_conn_edge,
+            to_region=two_floors.upper_floor,
+            to_edge=((10, 1), (10, 5)),  # (10, 1) does not exist
+        )
+
+
+def test_connect_points_but_no_edge(two_floors):
+    with pytest.raises(
+        jps.SimulationError,
+        match=f"is not an edge of region {two_floors.ground_floor.id}",
+    ):
+        two_floors.surface.connect_regions(
+            from_region=two_floors.ground_floor,
+            from_edge=((0, 0), (5, 5)),  # diagonal
+            to_region=two_floors.upper_floor,
+            to_edge=two_floors.upper_conn_edge,
+        )
+
+
+def test_connect_too_steep_stairs():
+    builder = jps.GeometryBuilder()
+    id_0 = builder.add_region(boundary=rectangle((0, 0), (5, 5)), height=0.0)
+    id_1 = builder.add_region(boundary=rectangle((6, 0), (8, 5)), height=3.0)
+    with pytest.raises(jps.SimulationError, match="too steep"):
+        builder.connect_regions(
+            from_region=id_0,
+            from_edge=((5, 0), (5, 5)),
+            to_region=id_1,
+            to_edge=((6, 0), (6, 5)),
+        )
+
+
+def test_connect_not_planar():
+    builder = jps.GeometryBuilder()
+    id_0 = builder.add_region(boundary=rectangle((0, 0), (5, 5)), height=0.0)
+    id_1 = builder.add_region(
+        boundary=rectangle((10, 10), (15, 15)), height=3.0
+    )
+    # connector edges not parallel in 2D --> not planar
+    with pytest.raises(jps.SimulationError, match="not planar"):
+        builder.connect_regions(
+            from_region=id_0,
+            from_edge=((5, 0), (5, 5)),
+            to_region=id_1,
+            to_edge=((10, 10), (15, 10)),
+        )
+
+
+def test_connector_not_simple_in_2d():
+    builder = jps.GeometryBuilder()
+    id_0 = builder.add_region(boundary=rectangle((0, 0), (4, 4)), height=0.0)
+    id_1 = builder.add_region(boundary=rectangle((4, 6), (6, 8)), height=0.0)
+    expected_error = "Connector is no simple polygon"
+    # edges collinear
+    with pytest.raises(jps.SimulationError, match=expected_error):
+        builder.connect_regions(
+            from_region=id_0,
+            from_edge=((4, 0), (4, 4)),
+            to_region=id_1,
+            to_edge=((4, 6), (4, 8)),
+        )
+    id_2 = builder.add_region(boundary=rectangle((2, 2), (6, 3)), height=2.0)
+    id_3 = builder.add_region(boundary=rectangle((4, 1), (6, 3)), height=4.0)
+    # edges cross in xy
+    with pytest.raises(jps.SimulationError, match=expected_error):
+        builder.connect_regions(
+            from_region=id_0,
+            from_edge=((4, 0), (4, 4)),
+            to_region=id_2,
+            to_edge=((2, 2), (6, 2)),
+        )
+    # edges overlap in xy
+    with pytest.raises(jps.SimulationError, match=expected_error):
+        builder.connect_regions(
+            from_region=id_0,
+            from_edge=((4, 0), (4, 4)),
+            to_region=id_3,
+            to_edge=((4, 1), (4, 3)),
+        )
+
+
+def test_connect_to_connector(two_floors):
+    stairs = two_floors.add_stairs()
+    # from connector
+    with pytest.raises(
+        jps.SimulationError, match=f"fromRegion {stairs.id} is not connectable"
+    ):
+        two_floors.surface.connect_regions(
+            from_region=stairs,
+            from_edge=((5, 0), (10, 0)),
+            to_region=two_floors.ground_floor,
+            to_edge=((0, 0), (0, 5)),
+        )
+    # to connector
+    with pytest.raises(
+        jps.SimulationError, match=f"toRegion {stairs.id} is not connectable"
+    ):
+        two_floors.surface.connect_regions(
+            from_region=two_floors.ground_floor,
+            from_edge=((0, 0), (0, 5)),
+            to_region=stairs,
+            to_edge=((5, 0), (10, 0)),
+        )
+
+
+########### Error cases: Create Geometry ###########
+def test_empty_mesh():
+    builder = jps.GeometryBuilder()
+    with pytest.raises(jps.SimulationError, match="No Geometry"):
+        builder.build()
+
+
+def test_unconnected_geometry():
+    builder = jps.GeometryBuilder()
+    polygon = rectangle((0, 0), (1, 1))
+    builder.add_region(boundary=polygon, height=0.0)
+    builder.add_region(boundary=polygon, height=3.0)
+    with pytest.raises(jps.SimulationError, match="is not connected"):
+        builder.build()
+
+
+def test_stairs_through_other_floor():
+    builder = jps.GeometryBuilder()
+    floor = rectangle((0, 0), (100, 100))
+    ground_floor = builder.add_region(
+        boundary=floor, holes=[rectangle((20, 20), (24, 22))], height=0.0
+    )
+    first_floor = builder.add_region(boundary=floor, height=3.0)
+    second_floor = builder.add_region(
+        boundary=floor, holes=[rectangle((36, 40), (40, 42))], height=6.0
+    )
+    stairs = builder.connect_regions(
+        from_region=ground_floor,
+        from_edge=((20, 20), (20, 22)),
+        to_region=second_floor,
+        to_edge=((40, 40), (40, 42)),
+    )
+    with pytest.raises(jps.SimulationError) as error:
+        builder.build()
+    message = str(error.value)
+    assert "pass through each other" in message
+    assert re.search(rf"[Rr]egion {first_floor.id}\b", message)
+    assert re.search(rf"[Rr]egion {stairs.id}\b", message)
+
+
+def test_edge_used_by_several_connectors(two_floors):
+    two_floors.add_stairs()
+    lower_floor = two_floors.surface.add_region(
+        boundary=rectangle((10, 0), (15, 5)), height=-3.0
+    )
+    with pytest.raises(
+        jps.SimulationError,
+        match=f"of region {two_floors.ground_floor.id} is already connected",
+    ):
+        two_floors.surface.connect_regions(
+            from_region=two_floors.ground_floor,
+            from_edge=two_floors.ground_conn_edge,
+            to_region=lower_floor,
+            to_edge=two_floors.upper_conn_edge,
+        )
+
+
+def test_impossible_stairs(two_floors):
+    floor3 = two_floors.surface.add_region(
+        boundary=rectangle((0, 0), (5, 5)), height=3.0
+    )
+    # the stairs would lie on top of both floors instead of next to them
+    with pytest.raises(
+        jps.SimulationError,
+        match="Connector does not lie outside of both regions",
+    ):
+        two_floors.surface.connect_regions(
+            from_region=two_floors.ground_floor,
+            from_edge=two_floors.ground_conn_edge,
+            to_region=floor3,
+            to_edge=((0, 0), (0, 5)),
+        )
+
+
+########### Correct cases ###########
+def test_region_ids(two_floors):
+    stairs = two_floors.add_stairs()
+    regions = [two_floors.ground_floor, two_floors.upper_floor, stairs]
+    assert [r.id for r in regions] == [0, 1, 2]
+    geometry = two_floors.surface.build()
+    assert geometry.region_count() == 3
+    assert geometry.regions() == regions
+
+
+def test_add_region_from_shapely_polygon():
+    builder = jps.GeometryBuilder()
+    floor = rectangle((0, 0), (10, 10))
+    ground_floor = shapely.Polygon(
+        floor, holes=[[(2, 2), (6, 2), (6, 2.2), (6, 3.8), (6, 4), (2, 4)]]
+    )
+    first_floor = shapely.Polygon(
+        floor, holes=[[(2, 4), (2, 3.8), (2, 2.2), (2, 2), (6, 4)]]
+    )
+
+    id_0 = builder.add_region(polygon=ground_floor, height=0.0)
+    id_1 = builder.add_region(polygon=first_floor, height=3.0)
+    # connecting hole edges only works if the holes were converted
+    builder.connect_regions(
+        from_region=id_0,
+        from_edge=((6, 2.2), (6, 3.8)),
+        to_region=id_1,
+        to_edge=((2, 2.2), (2, 3.8)),
+    )
+    assert builder.build().region_count() == 3
+
+
+def test_add_region_requires_height():
+    builder = jps.GeometryBuilder()
+    with pytest.raises(TypeError):
+        builder.add_region(boundary=rectangle((0, 0), (10, 10)))
+    with pytest.raises(TypeError):
+        builder.add_region(polygon=shapely.box(0, 0, 10, 10))
+
+
+def test_striped_floor():
+    builder = jps.GeometryBuilder()
+    num = 10
+    prev_id = -1
+    for x in range(num):
+        stripe = rectangle((2 * x, 0), (2 * x + 1, 1))
+        new_id = builder.add_region(boundary=stripe, height=0.0)
+        if x > 0:
+            builder.connect_regions(
+                from_region=prev_id,
+                from_edge=((2 * x - 1, 0), (2 * x - 1, 1)),
+                to_region=new_id,
+                to_edge=((2 * x, 0), (2 * x, 1)),
+            )
+        prev_id = new_id
+
+    geo = builder.build()
+    assert geo.region_count() == 2 * num - 1
+
+
+def test_builder_cannot_be_used_after_build():
+    builder = jps.GeometryBuilder()
+    builder.add_region(
+        boundary=[(0, 0), (10, 0), (10, 10), (0, 10)], height=0.0
+    )
+    builder.build()
+    with pytest.raises(jps.SimulationError, match="already built"):
+        builder.add_region(
+            boundary=[(0, 20), (10, 20), (10, 30), (0, 30)], height=0.0
+        )
+
+
+def test_add_region_accepts_closed_point_lists():
+    builder = jps.GeometryBuilder()
+    room = shapely.Polygon(
+        [(0, 0), (10, 0), (10, 10), (0, 10)],
+        holes=[[(2, 2), (2, 4), (4, 4), (4, 2)]],
+    )
+    builder.add_region(
+        boundary=list(room.exterior.coords),
+        holes=[list(hole.coords) for hole in room.interiors],
+        height=0.0,
+    )
+    builder.build()

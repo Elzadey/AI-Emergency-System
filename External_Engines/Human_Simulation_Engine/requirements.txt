@@ -1,0 +1,39 @@
+numpy~=2.2
+shapely~=2.1
+h5py~=3.11
+hdf5plugin~=7.0
+# runtime deps of the separate jupedsim-vis distribution in
+# jupedsim_vis/, needed to run it from the checkout and for its tests
+pyside6~=6.8
+vtk~=9.4
+# build deps
+build
+scikit-build-core~=1.1
+pybind11-stubgen>=3.0,<4
+
+# test deps
+pytest~=9.1
+pandas~=2.2
+pedpy~=1.5
+plotly>=6
+
+# ci deps
+jinja2~=3.1
+# same minor version as the ruff hook in .pre-commit-config.yaml
+ruff~=0.17.0
+pre-commit~=4.5
+mypy~=2.3
+types-shapely~=2.1
+# deps of jupedsim.org/tools (jps_website_tooling); its tests run in `ninja tests`
+# and build a minimal Sphinx project (the Sphinx pin lives in the www file)
+packaging~=26.0
+pagefind[bin]~=1.5
+PyGithub~=2.10
+-r jupedsim.org/www/requirements.txt
+# deps of scripts/dxf2wkt.py: `ninja tests` runs its `--selftest` (CMake
+# target scripttests); the jupedsim package itself does not need them
+ezdxf~=1.4
+geopandas~=1.2
+matplotlib~=3.11
+rich~=15.0
+typer~=0.27

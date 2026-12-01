@@ -1,0 +1,1593 @@
+{
+ "nodes": {
+  "C0_F_1.5": {
+   "floor": 0,
+   "x": 1.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_4.0": {
+   "floor": 0,
+   "x": 4.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_8.0": {
+   "floor": 0,
+   "x": 8.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_14.0": {
+   "floor": 0,
+   "x": 14.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_17.5": {
+   "floor": 0,
+   "x": 17.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_25.0": {
+   "floor": 0,
+   "x": 25,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_30.0": {
+   "floor": 0,
+   "x": 30,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_35.0": {
+   "floor": 0,
+   "x": 35,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_36.5": {
+   "floor": 0,
+   "x": 36.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_46.0": {
+   "floor": 0,
+   "x": 46.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_56.0": {
+   "floor": 0,
+   "x": 56.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_F_58.5": {
+   "floor": 0,
+   "x": 58.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C0_B_1.5": {
+   "floor": 0,
+   "x": 1.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_4.0": {
+   "floor": 0,
+   "x": 4.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_14.0": {
+   "floor": 0,
+   "x": 14,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_15.0": {
+   "floor": 0,
+   "x": 15.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_23.5": {
+   "floor": 0,
+   "x": 23.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_30.0": {
+   "floor": 0,
+   "x": 30,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_42.5": {
+   "floor": 0,
+   "x": 42.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_45.0": {
+   "floor": 0,
+   "x": 45.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_46.0": {
+   "floor": 0,
+   "x": 46,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_52.0": {
+   "floor": 0,
+   "x": 52.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_56.0": {
+   "floor": 0,
+   "x": 56.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C0_B_58.5": {
+   "floor": 0,
+   "x": 58.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "K0_W": {
+   "floor": 0,
+   "x": 1.5,
+   "y": 28,
+   "type": "corridor"
+  },
+  "K0_C": {
+   "floor": 0,
+   "x": 30,
+   "y": 28,
+   "type": "corridor"
+  },
+  "K0_E": {
+   "floor": 0,
+   "x": 58.5,
+   "y": 28,
+   "type": "corridor"
+  },
+  "R0_stairSW": {
+   "floor": 0,
+   "x": 4.0,
+   "y": 8.0,
+   "type": "stair"
+  },
+  "EXIT_stairSW": {
+   "floor": 0,
+   "x": -0.75,
+   "y": 8.0,
+   "type": "exit"
+  },
+  "R0_lab": {
+   "floor": 0,
+   "x": 14.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "EXIT_lab": {
+   "floor": 0,
+   "x": 14.0,
+   "y": -0.75,
+   "type": "exit"
+  },
+  "R0_lobby": {
+   "floor": 0,
+   "x": 30.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "EXIT_lobby": {
+   "floor": 0,
+   "x": 30.0,
+   "y": -0.75,
+   "type": "exit"
+  },
+  "R0_radiology": {
+   "floor": 0,
+   "x": 46.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "EXIT_radiology": {
+   "floor": 0,
+   "x": 46.0,
+   "y": -0.75,
+   "type": "exit"
+  },
+  "R0_stairSE": {
+   "floor": 0,
+   "x": 56.0,
+   "y": 8.0,
+   "type": "stair"
+  },
+  "EXIT_stairSE": {
+   "floor": 0,
+   "x": 60.75,
+   "y": 8.0,
+   "type": "exit"
+  },
+  "R0_consult1": {
+   "floor": 0,
+   "x": 8.0,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R0_pharmacy": {
+   "floor": 0,
+   "x": 20.5,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R0_consult2": {
+   "floor": 0,
+   "x": 39.5,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R0_admin": {
+   "floor": 0,
+   "x": 52.0,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R0_stairNW": {
+   "floor": 0,
+   "x": 4.0,
+   "y": 48.0,
+   "type": "stair"
+  },
+  "EXIT_stairNW": {
+   "floor": 0,
+   "x": -0.75,
+   "y": 48.0,
+   "type": "exit"
+  },
+  "R0_ER": {
+   "floor": 0,
+   "x": 15.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "EXIT_ER": {
+   "floor": 0,
+   "x": 15.0,
+   "y": 56.75,
+   "type": "exit"
+  },
+  "R0_waiting": {
+   "floor": 0,
+   "x": 30.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R0_cafeteria": {
+   "floor": 0,
+   "x": 45.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "EXIT_cafeteria": {
+   "floor": 0,
+   "x": 45.0,
+   "y": 56.75,
+   "type": "exit"
+  },
+  "R0_stairNE": {
+   "floor": 0,
+   "x": 56.0,
+   "y": 48.0,
+   "type": "stair"
+  },
+  "EXIT_stairNE": {
+   "floor": 0,
+   "x": 60.75,
+   "y": 48.0,
+   "type": "exit"
+  },
+  "EXIT_front_W": {
+   "floor": 0,
+   "x": -0.75,
+   "y": 18.0,
+   "type": "exit"
+  },
+  "EXIT_back_W": {
+   "floor": 0,
+   "x": -0.75,
+   "y": 38.0,
+   "type": "exit"
+  },
+  "EXIT_conn_W": {
+   "floor": 0,
+   "x": -0.75,
+   "y": 28.0,
+   "type": "exit"
+  },
+  "EXIT_front_E": {
+   "floor": 0,
+   "x": 60.75,
+   "y": 18.0,
+   "type": "exit"
+  },
+  "EXIT_back_E": {
+   "floor": 0,
+   "x": 60.75,
+   "y": 38.0,
+   "type": "exit"
+  },
+  "EXIT_conn_E": {
+   "floor": 0,
+   "x": 60.75,
+   "y": 28.0,
+   "type": "exit"
+  },
+  "C1_F_1.5": {
+   "floor": 1,
+   "x": 1.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_4.0": {
+   "floor": 1,
+   "x": 4.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_8.0": {
+   "floor": 1,
+   "x": 8.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_14.0": {
+   "floor": 1,
+   "x": 14.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_17.5": {
+   "floor": 1,
+   "x": 17.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_25.0": {
+   "floor": 1,
+   "x": 25.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_30.0": {
+   "floor": 1,
+   "x": 30,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_35.0": {
+   "floor": 1,
+   "x": 35.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_36.5": {
+   "floor": 1,
+   "x": 36.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_46.0": {
+   "floor": 1,
+   "x": 46.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_56.0": {
+   "floor": 1,
+   "x": 56.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_F_58.5": {
+   "floor": 1,
+   "x": 58.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C1_B_1.5": {
+   "floor": 1,
+   "x": 1.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_4.0": {
+   "floor": 1,
+   "x": 4.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_15.0": {
+   "floor": 1,
+   "x": 15.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_23.5": {
+   "floor": 1,
+   "x": 23.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_30.0": {
+   "floor": 1,
+   "x": 30,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_42.5": {
+   "floor": 1,
+   "x": 42.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_45.0": {
+   "floor": 1,
+   "x": 45.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_52.0": {
+   "floor": 1,
+   "x": 52.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_56.0": {
+   "floor": 1,
+   "x": 56.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C1_B_58.5": {
+   "floor": 1,
+   "x": 58.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "K1_W": {
+   "floor": 1,
+   "x": 1.5,
+   "y": 28,
+   "type": "corridor"
+  },
+  "K1_C": {
+   "floor": 1,
+   "x": 30,
+   "y": 28,
+   "type": "corridor"
+  },
+  "K1_E": {
+   "floor": 1,
+   "x": 58.5,
+   "y": 28,
+   "type": "corridor"
+  },
+  "R1_stairSW": {
+   "floor": 1,
+   "x": 4.0,
+   "y": 8.0,
+   "type": "stair"
+  },
+  "R1_wardS1": {
+   "floor": 1,
+   "x": 14.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R1_wardS2": {
+   "floor": 1,
+   "x": 25.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R1_wardS3": {
+   "floor": 1,
+   "x": 35.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R1_wardS4": {
+   "floor": 1,
+   "x": 46.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R1_stairSE": {
+   "floor": 1,
+   "x": 56.0,
+   "y": 8.0,
+   "type": "stair"
+  },
+  "R1_OR1": {
+   "floor": 1,
+   "x": 8.0,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R1_OR2": {
+   "floor": 1,
+   "x": 20.5,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R1_ICU": {
+   "floor": 1,
+   "x": 39.5,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R1_nurse_station": {
+   "floor": 1,
+   "x": 52.0,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R1_stairNW": {
+   "floor": 1,
+   "x": 4.0,
+   "y": 48.0,
+   "type": "stair"
+  },
+  "R1_OR3": {
+   "floor": 1,
+   "x": 15.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R1_ICU2": {
+   "floor": 1,
+   "x": 30.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R1_wardN1": {
+   "floor": 1,
+   "x": 45.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R1_stairNE": {
+   "floor": 1,
+   "x": 56.0,
+   "y": 48.0,
+   "type": "stair"
+  },
+  "C2_F_1.5": {
+   "floor": 2,
+   "x": 1.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_4.0": {
+   "floor": 2,
+   "x": 4.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_8.0": {
+   "floor": 2,
+   "x": 8.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_14.0": {
+   "floor": 2,
+   "x": 14.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_17.5": {
+   "floor": 2,
+   "x": 17.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_25.0": {
+   "floor": 2,
+   "x": 25.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_30.0": {
+   "floor": 2,
+   "x": 30,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_35.0": {
+   "floor": 2,
+   "x": 35.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_36.5": {
+   "floor": 2,
+   "x": 36.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_46.0": {
+   "floor": 2,
+   "x": 46.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_56.0": {
+   "floor": 2,
+   "x": 56.0,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_F_58.5": {
+   "floor": 2,
+   "x": 58.5,
+   "y": 18,
+   "type": "corridor"
+  },
+  "C2_B_1.5": {
+   "floor": 2,
+   "x": 1.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_4.0": {
+   "floor": 2,
+   "x": 4.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_15.0": {
+   "floor": 2,
+   "x": 15.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_23.5": {
+   "floor": 2,
+   "x": 23.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_30.0": {
+   "floor": 2,
+   "x": 30,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_42.5": {
+   "floor": 2,
+   "x": 42.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_45.0": {
+   "floor": 2,
+   "x": 45.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_52.0": {
+   "floor": 2,
+   "x": 52.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_56.0": {
+   "floor": 2,
+   "x": 56.0,
+   "y": 38,
+   "type": "corridor"
+  },
+  "C2_B_58.5": {
+   "floor": 2,
+   "x": 58.5,
+   "y": 38,
+   "type": "corridor"
+  },
+  "K2_W": {
+   "floor": 2,
+   "x": 1.5,
+   "y": 28,
+   "type": "corridor"
+  },
+  "K2_C": {
+   "floor": 2,
+   "x": 30,
+   "y": 28,
+   "type": "corridor"
+  },
+  "K2_E": {
+   "floor": 2,
+   "x": 58.5,
+   "y": 28,
+   "type": "corridor"
+  },
+  "R2_stairSW": {
+   "floor": 2,
+   "x": 4.0,
+   "y": 8.0,
+   "type": "stair"
+  },
+  "R2_wardS1": {
+   "floor": 2,
+   "x": 14.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R2_wardS2": {
+   "floor": 2,
+   "x": 25.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R2_wardS3": {
+   "floor": 2,
+   "x": 35.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R2_wardS4": {
+   "floor": 2,
+   "x": 46.0,
+   "y": 8.0,
+   "type": "room"
+  },
+  "R2_stairSE": {
+   "floor": 2,
+   "x": 56.0,
+   "y": 8.0,
+   "type": "stair"
+  },
+  "R2_wardM1": {
+   "floor": 2,
+   "x": 8.0,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R2_wardM2": {
+   "floor": 2,
+   "x": 20.5,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R2_wardM3": {
+   "floor": 2,
+   "x": 39.5,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R2_admin": {
+   "floor": 2,
+   "x": 52.0,
+   "y": 28.0,
+   "type": "room"
+  },
+  "R2_stairNW": {
+   "floor": 2,
+   "x": 4.0,
+   "y": 48.0,
+   "type": "stair"
+  },
+  "R2_wardN1": {
+   "floor": 2,
+   "x": 15.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R2_wardN2": {
+   "floor": 2,
+   "x": 30.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R2_admin2": {
+   "floor": 2,
+   "x": 45.0,
+   "y": 48.0,
+   "type": "room"
+  },
+  "R2_stairNE": {
+   "floor": 2,
+   "x": 56.0,
+   "y": 48.0,
+   "type": "stair"
+  }
+ },
+ "edges": [
+  {
+   "a": "C0_B_1.5",
+   "b": "C0_B_4.0",
+   "length": 2.5
+  },
+  {
+   "a": "C0_B_1.5",
+   "b": "EXIT_back_W",
+   "length": 2.25
+  },
+  {
+   "a": "C0_B_1.5",
+   "b": "K0_W",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_14.0",
+   "b": "C0_B_15.0",
+   "length": 1.0
+  },
+  {
+   "a": "C0_B_14.0",
+   "b": "C0_B_4.0",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_15.0",
+   "b": "C0_B_23.5",
+   "length": 8.5
+  },
+  {
+   "a": "C0_B_15.0",
+   "b": "R0_ER",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_23.5",
+   "b": "C0_B_30.0",
+   "length": 6.5
+  },
+  {
+   "a": "C0_B_23.5",
+   "b": "R0_pharmacy",
+   "length": 10.44
+  },
+  {
+   "a": "C0_B_30.0",
+   "b": "C0_B_42.5",
+   "length": 12.5
+  },
+  {
+   "a": "C0_B_30.0",
+   "b": "K0_C",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_30.0",
+   "b": "R0_waiting",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_4.0",
+   "b": "R0_stairNW",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_42.5",
+   "b": "C0_B_45.0",
+   "length": 2.5
+  },
+  {
+   "a": "C0_B_42.5",
+   "b": "R0_consult2",
+   "length": 10.44
+  },
+  {
+   "a": "C0_B_45.0",
+   "b": "C0_B_46.0",
+   "length": 1.0
+  },
+  {
+   "a": "C0_B_45.0",
+   "b": "R0_cafeteria",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_46.0",
+   "b": "C0_B_52.0",
+   "length": 6.0
+  },
+  {
+   "a": "C0_B_52.0",
+   "b": "C0_B_56.0",
+   "length": 4.0
+  },
+  {
+   "a": "C0_B_52.0",
+   "b": "R0_admin",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_56.0",
+   "b": "C0_B_58.5",
+   "length": 2.5
+  },
+  {
+   "a": "C0_B_56.0",
+   "b": "R0_stairNE",
+   "length": 10.0
+  },
+  {
+   "a": "C0_B_58.5",
+   "b": "EXIT_back_E",
+   "length": 2.25
+  },
+  {
+   "a": "C0_B_58.5",
+   "b": "K0_E",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_1.5",
+   "b": "C0_F_4.0",
+   "length": 2.5
+  },
+  {
+   "a": "C0_F_1.5",
+   "b": "EXIT_front_W",
+   "length": 2.25
+  },
+  {
+   "a": "C0_F_1.5",
+   "b": "K0_W",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_14.0",
+   "b": "C0_F_17.5",
+   "length": 3.5
+  },
+  {
+   "a": "C0_F_14.0",
+   "b": "C0_F_8.0",
+   "length": 6.0
+  },
+  {
+   "a": "C0_F_14.0",
+   "b": "R0_lab",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_17.5",
+   "b": "C0_F_25.0",
+   "length": 7.5
+  },
+  {
+   "a": "C0_F_17.5",
+   "b": "R0_pharmacy",
+   "length": 10.44
+  },
+  {
+   "a": "C0_F_25.0",
+   "b": "C0_F_30.0",
+   "length": 5.0
+  },
+  {
+   "a": "C0_F_25.0",
+   "b": "R0_lobby",
+   "length": 11.18
+  },
+  {
+   "a": "C0_F_30.0",
+   "b": "C0_F_35.0",
+   "length": 5.0
+  },
+  {
+   "a": "C0_F_30.0",
+   "b": "K0_C",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_35.0",
+   "b": "C0_F_36.5",
+   "length": 1.5
+  },
+  {
+   "a": "C0_F_35.0",
+   "b": "R0_lobby",
+   "length": 11.18
+  },
+  {
+   "a": "C0_F_36.5",
+   "b": "C0_F_46.0",
+   "length": 9.5
+  },
+  {
+   "a": "C0_F_36.5",
+   "b": "R0_consult2",
+   "length": 10.44
+  },
+  {
+   "a": "C0_F_4.0",
+   "b": "C0_F_8.0",
+   "length": 4.0
+  },
+  {
+   "a": "C0_F_4.0",
+   "b": "R0_stairSW",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_46.0",
+   "b": "C0_F_56.0",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_46.0",
+   "b": "R0_radiology",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_56.0",
+   "b": "C0_F_58.5",
+   "length": 2.5
+  },
+  {
+   "a": "C0_F_56.0",
+   "b": "R0_stairSE",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_58.5",
+   "b": "EXIT_front_E",
+   "length": 2.25
+  },
+  {
+   "a": "C0_F_58.5",
+   "b": "K0_E",
+   "length": 10.0
+  },
+  {
+   "a": "C0_F_8.0",
+   "b": "R0_consult1",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_1.5",
+   "b": "C1_B_4.0",
+   "length": 2.5
+  },
+  {
+   "a": "C1_B_1.5",
+   "b": "K1_W",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_15.0",
+   "b": "C1_B_23.5",
+   "length": 8.5
+  },
+  {
+   "a": "C1_B_15.0",
+   "b": "C1_B_4.0",
+   "length": 11.0
+  },
+  {
+   "a": "C1_B_15.0",
+   "b": "R1_OR3",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_23.5",
+   "b": "C1_B_30.0",
+   "length": 6.5
+  },
+  {
+   "a": "C1_B_23.5",
+   "b": "R1_OR2",
+   "length": 10.44
+  },
+  {
+   "a": "C1_B_30.0",
+   "b": "C1_B_42.5",
+   "length": 12.5
+  },
+  {
+   "a": "C1_B_30.0",
+   "b": "K1_C",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_30.0",
+   "b": "R1_ICU2",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_4.0",
+   "b": "R1_stairNW",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_42.5",
+   "b": "C1_B_45.0",
+   "length": 2.5
+  },
+  {
+   "a": "C1_B_42.5",
+   "b": "R1_ICU",
+   "length": 10.44
+  },
+  {
+   "a": "C1_B_45.0",
+   "b": "C1_B_52.0",
+   "length": 7.0
+  },
+  {
+   "a": "C1_B_45.0",
+   "b": "R1_wardN1",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_52.0",
+   "b": "C1_B_56.0",
+   "length": 4.0
+  },
+  {
+   "a": "C1_B_52.0",
+   "b": "R1_nurse_station",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_56.0",
+   "b": "C1_B_58.5",
+   "length": 2.5
+  },
+  {
+   "a": "C1_B_56.0",
+   "b": "R1_stairNE",
+   "length": 10.0
+  },
+  {
+   "a": "C1_B_58.5",
+   "b": "K1_E",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_1.5",
+   "b": "C1_F_4.0",
+   "length": 2.5
+  },
+  {
+   "a": "C1_F_1.5",
+   "b": "K1_W",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_14.0",
+   "b": "C1_F_17.5",
+   "length": 3.5
+  },
+  {
+   "a": "C1_F_14.0",
+   "b": "C1_F_8.0",
+   "length": 6.0
+  },
+  {
+   "a": "C1_F_14.0",
+   "b": "R1_wardS1",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_17.5",
+   "b": "C1_F_25.0",
+   "length": 7.5
+  },
+  {
+   "a": "C1_F_17.5",
+   "b": "R1_OR2",
+   "length": 10.44
+  },
+  {
+   "a": "C1_F_25.0",
+   "b": "C1_F_30.0",
+   "length": 5.0
+  },
+  {
+   "a": "C1_F_25.0",
+   "b": "R1_wardS2",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_30.0",
+   "b": "C1_F_35.0",
+   "length": 5.0
+  },
+  {
+   "a": "C1_F_30.0",
+   "b": "K1_C",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_35.0",
+   "b": "C1_F_36.5",
+   "length": 1.5
+  },
+  {
+   "a": "C1_F_35.0",
+   "b": "R1_wardS3",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_36.5",
+   "b": "C1_F_46.0",
+   "length": 9.5
+  },
+  {
+   "a": "C1_F_36.5",
+   "b": "R1_ICU",
+   "length": 10.44
+  },
+  {
+   "a": "C1_F_4.0",
+   "b": "C1_F_8.0",
+   "length": 4.0
+  },
+  {
+   "a": "C1_F_4.0",
+   "b": "R1_stairSW",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_46.0",
+   "b": "C1_F_56.0",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_46.0",
+   "b": "R1_wardS4",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_56.0",
+   "b": "C1_F_58.5",
+   "length": 2.5
+  },
+  {
+   "a": "C1_F_56.0",
+   "b": "R1_stairSE",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_58.5",
+   "b": "K1_E",
+   "length": 10.0
+  },
+  {
+   "a": "C1_F_8.0",
+   "b": "R1_OR1",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_1.5",
+   "b": "C2_B_4.0",
+   "length": 2.5
+  },
+  {
+   "a": "C2_B_1.5",
+   "b": "K2_W",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_15.0",
+   "b": "C2_B_23.5",
+   "length": 8.5
+  },
+  {
+   "a": "C2_B_15.0",
+   "b": "C2_B_4.0",
+   "length": 11.0
+  },
+  {
+   "a": "C2_B_15.0",
+   "b": "R2_wardN1",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_23.5",
+   "b": "C2_B_30.0",
+   "length": 6.5
+  },
+  {
+   "a": "C2_B_23.5",
+   "b": "R2_wardM2",
+   "length": 10.44
+  },
+  {
+   "a": "C2_B_30.0",
+   "b": "C2_B_42.5",
+   "length": 12.5
+  },
+  {
+   "a": "C2_B_30.0",
+   "b": "K2_C",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_30.0",
+   "b": "R2_wardN2",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_4.0",
+   "b": "R2_stairNW",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_42.5",
+   "b": "C2_B_45.0",
+   "length": 2.5
+  },
+  {
+   "a": "C2_B_42.5",
+   "b": "R2_wardM3",
+   "length": 10.44
+  },
+  {
+   "a": "C2_B_45.0",
+   "b": "C2_B_52.0",
+   "length": 7.0
+  },
+  {
+   "a": "C2_B_45.0",
+   "b": "R2_admin2",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_52.0",
+   "b": "C2_B_56.0",
+   "length": 4.0
+  },
+  {
+   "a": "C2_B_52.0",
+   "b": "R2_admin",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_56.0",
+   "b": "C2_B_58.5",
+   "length": 2.5
+  },
+  {
+   "a": "C2_B_56.0",
+   "b": "R2_stairNE",
+   "length": 10.0
+  },
+  {
+   "a": "C2_B_58.5",
+   "b": "K2_E",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_1.5",
+   "b": "C2_F_4.0",
+   "length": 2.5
+  },
+  {
+   "a": "C2_F_1.5",
+   "b": "K2_W",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_14.0",
+   "b": "C2_F_17.5",
+   "length": 3.5
+  },
+  {
+   "a": "C2_F_14.0",
+   "b": "C2_F_8.0",
+   "length": 6.0
+  },
+  {
+   "a": "C2_F_14.0",
+   "b": "R2_wardS1",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_17.5",
+   "b": "C2_F_25.0",
+   "length": 7.5
+  },
+  {
+   "a": "C2_F_17.5",
+   "b": "R2_wardM2",
+   "length": 10.44
+  },
+  {
+   "a": "C2_F_25.0",
+   "b": "C2_F_30.0",
+   "length": 5.0
+  },
+  {
+   "a": "C2_F_25.0",
+   "b": "R2_wardS2",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_30.0",
+   "b": "C2_F_35.0",
+   "length": 5.0
+  },
+  {
+   "a": "C2_F_30.0",
+   "b": "K2_C",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_35.0",
+   "b": "C2_F_36.5",
+   "length": 1.5
+  },
+  {
+   "a": "C2_F_35.0",
+   "b": "R2_wardS3",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_36.5",
+   "b": "C2_F_46.0",
+   "length": 9.5
+  },
+  {
+   "a": "C2_F_36.5",
+   "b": "R2_wardM3",
+   "length": 10.44
+  },
+  {
+   "a": "C2_F_4.0",
+   "b": "C2_F_8.0",
+   "length": 4.0
+  },
+  {
+   "a": "C2_F_4.0",
+   "b": "R2_stairSW",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_46.0",
+   "b": "C2_F_56.0",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_46.0",
+   "b": "R2_wardS4",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_56.0",
+   "b": "C2_F_58.5",
+   "length": 2.5
+  },
+  {
+   "a": "C2_F_56.0",
+   "b": "R2_stairSE",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_58.5",
+   "b": "K2_E",
+   "length": 10.0
+  },
+  {
+   "a": "C2_F_8.0",
+   "b": "R2_wardM1",
+   "length": 10.0
+  },
+  {
+   "a": "EXIT_ER",
+   "b": "R0_ER",
+   "length": 8.75
+  },
+  {
+   "a": "EXIT_cafeteria",
+   "b": "R0_cafeteria",
+   "length": 8.75
+  },
+  {
+   "a": "EXIT_conn_E",
+   "b": "K0_E",
+   "length": 2.25
+  },
+  {
+   "a": "EXIT_conn_W",
+   "b": "K0_W",
+   "length": 2.25
+  },
+  {
+   "a": "EXIT_lab",
+   "b": "R0_lab",
+   "length": 8.75
+  },
+  {
+   "a": "EXIT_lobby",
+   "b": "R0_lobby",
+   "length": 8.75
+  },
+  {
+   "a": "EXIT_radiology",
+   "b": "R0_radiology",
+   "length": 8.75
+  },
+  {
+   "a": "EXIT_stairNE",
+   "b": "R0_stairNE",
+   "length": 4.75
+  },
+  {
+   "a": "EXIT_stairNW",
+   "b": "R0_stairNW",
+   "length": 4.75
+  },
+  {
+   "a": "EXIT_stairSE",
+   "b": "R0_stairSE",
+   "length": 4.75
+  },
+  {
+   "a": "EXIT_stairSW",
+   "b": "R0_stairSW",
+   "length": 4.75
+  },
+  {
+   "a": "R0_stairNE",
+   "b": "R1_stairNE",
+   "length": 14
+  },
+  {
+   "a": "R0_stairNW",
+   "b": "R1_stairNW",
+   "length": 14
+  },
+  {
+   "a": "R0_stairSE",
+   "b": "R1_stairSE",
+   "length": 14
+  },
+  {
+   "a": "R0_stairSW",
+   "b": "R1_stairSW",
+   "length": 14
+  },
+  {
+   "a": "R1_stairNE",
+   "b": "R2_stairNE",
+   "length": 14
+  },
+  {
+   "a": "R1_stairNW",
+   "b": "R2_stairNW",
+   "length": 14
+  },
+  {
+   "a": "R1_stairSE",
+   "b": "R2_stairSE",
+   "length": 14
+  },
+  {
+   "a": "R1_stairSW",
+   "b": "R2_stairSW",
+   "length": 14
+  }
+ ],
+ "note": "Nodes: room centers, corridor junctions, stairs, EXIT nodes. Edge length in meters. Use for BFS/A*/Dijkstra; block nodes/edges to simulate fire."
+}

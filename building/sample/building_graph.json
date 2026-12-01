@@ -1,0 +1,271 @@
+{
+  "nodes": [
+    {
+      "node_id": "FLOOR_00_ROOM_000",
+      "kind": "room",
+      "floor_id": "FLOOR_00",
+      "position": [
+        2.26695,
+        3.222884,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_ROOM_001",
+      "kind": "room",
+      "floor_id": "FLOOR_00",
+      "position": [
+        1.810608,
+        1.164053,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_ROOM_002",
+      "kind": "room",
+      "floor_id": "FLOOR_00",
+      "position": [
+        0.97155,
+        3.21945,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_ROOM_003",
+      "kind": "room",
+      "floor_id": "FLOOR_00",
+      "position": [
+        4.05765,
+        3.21945,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_ROOM_004",
+      "kind": "room",
+      "floor_id": "FLOOR_00",
+      "position": [
+        4.47675,
+        1.16205,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_DOOR_000",
+      "kind": "door",
+      "floor_id": "FLOOR_00",
+      "position": [
+        1.6383,
+        0.05715,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_DOOR_001",
+      "kind": "door",
+      "floor_id": "FLOOR_00",
+      "position": [
+        1.4478,
+        2.286,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_DOOR_004",
+      "kind": "door",
+      "floor_id": "FLOOR_00",
+      "position": [
+        3.0861,
+        2.286,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_DOOR_007",
+      "kind": "door",
+      "floor_id": "FLOOR_00",
+      "position": [
+        3.5052,
+        0.5334,
+        0.0
+      ]
+    },
+    {
+      "node_id": "FLOOR_00_EXIT_000",
+      "kind": "exit",
+      "floor_id": "FLOOR_00",
+      "position": [
+        1.6383,
+        0.05715,
+        0.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "FLOOR_00_ROOM_001",
+      "target": "FLOOR_00_DOOR_000",
+      "distance": 1.120234,
+      "width": 0.5334,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.120234,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_000",
+      "target": "FLOOR_00_ROOM_001",
+      "distance": 1.120234,
+      "width": 0.5334,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.120234,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_ROOM_001",
+      "target": "FLOOR_00_DOOR_001",
+      "distance": 1.17915,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.17915,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_001",
+      "target": "FLOOR_00_ROOM_001",
+      "distance": 1.17915,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.17915,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_ROOM_002",
+      "target": "FLOOR_00_DOOR_001",
+      "distance": 1.047923,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.047923,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_001",
+      "target": "FLOOR_00_ROOM_002",
+      "distance": 1.047923,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.047923,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_ROOM_001",
+      "target": "FLOOR_00_DOOR_004",
+      "distance": 1.698719,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.698719,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_004",
+      "target": "FLOOR_00_ROOM_001",
+      "distance": 1.698719,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.698719,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_ROOM_003",
+      "target": "FLOOR_00_DOOR_004",
+      "distance": 1.347308,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.347308,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_004",
+      "target": "FLOOR_00_ROOM_003",
+      "distance": 1.347308,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.347308,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_ROOM_001",
+      "target": "FLOOR_00_DOOR_007",
+      "distance": 1.808139,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.808139,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_007",
+      "target": "FLOOR_00_ROOM_001",
+      "distance": 1.808139,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.808139,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_ROOM_004",
+      "target": "FLOOR_00_DOOR_007",
+      "distance": 1.157199,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.157199,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_007",
+      "target": "FLOOR_00_ROOM_004",
+      "distance": 1.157199,
+      "width": 0.4572,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 1.157199,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    },
+    {
+      "source": "FLOOR_00_DOOR_000",
+      "target": "FLOOR_00_EXIT_000",
+      "distance": 0.0,
+      "width": 0.0,
+      "floor_id": "FLOOR_00",
+      "traversal_cost": 0.0,
+      "accessibility": true,
+      "hazard_status": "clear",
+      "crowd_density": 0.0
+    }
+  ]
+}

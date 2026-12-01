@@ -1,0 +1,6 @@
+# Python Dependencies for Honeywell Industrial Digital Twin & Safety Command Center
+
+pygame>=2.5.0
+
+# Note: All other python backend modules (http.server, urllib, json, threading, math, heapq, enum)
+# are part of the standard Python 3 Library.

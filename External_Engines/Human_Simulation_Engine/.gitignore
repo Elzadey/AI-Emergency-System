@@ -1,0 +1,58 @@
+# Generated html
+/doc/html
+
+# tempfiles
+*~
+
+# Python specific ignores
+__pycache__/
+
+# example results
+*.sqlite
+*.h5
+
+# MacOS specifics
+.DS_Store
+
+# Vim local project settings
+.vim
+
+# Jupyter
+.ipynb_checkpoints
+
+# setuptools output
+/build/
+/dist/
+/jupedsim.egg-info/
+/python_modules/trame_viewer/trame_viewer.egg-info/
+/jupedsim_vis/jupedsim_vis.egg-info/
+/jupedsim_vis/dist/
+/jupedsim_vis/build/
+/jupedsim.org/docs/_build/
+/jupedsim.org/docs/citation/*.bib
+/jupedsim.org/docs/jupyter_execute/
+
+# clangd cache
+/.cache/
+/.worktrees/
+
+# compile_commands
+/compile_commands.json
+
+.idea/
+/build*
+
+# Rust build artifacts
+/libfloorfield/target/
+
+# doc-split theme fixture and website build output
+/jupedsim.org/theme/tests/_build/
+/jupedsim.org/theme/tests/fixture/_build/
+/jupedsim.org/theme/tests/fixture/api/
+/jupedsim.org/theme/tests/fixture/jupyter_execute/
+/jupedsim.org/www/_build/
+
+# jps_website_tooling: pip/setuptools build leftovers and pytest cache
+/jupedsim.org/tools/build/
+/jupedsim.org/tools/*.egg-info/
+/jupedsim.org/tools/.pytest_cache/

@@ -1,0 +1,96 @@
+/* Honeywell Industrial Command Center Styling - Modern Vanilla CSS */
+
+:root {
+  --hw-red: #EE3124;
+  --hw-red-glow: rgba(238, 49, 36, 0.4);
+  --bg-dark: #050811;
+  --panel-bg: rgba(13, 20, 36, 0.85);
+  --panel-border: rgba(51, 65, 85, 0.6);
+  --accent-blue: #0284c7;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #050811;
+  color: #f1f5f9;
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+.font-tech {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+  background: rgba(13, 20, 36, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(51, 65, 85, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-panel-danger {
+  background: rgba(45, 12, 18, 0.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.3);
+}
+
+/* Animations */
+@keyframes pulse-red {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(238, 49, 36, 0.6), 0 0 20px rgba(238, 49, 36, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(238, 49, 36, 0.9), 0 0 40px rgba(238, 49, 36, 0.7);
+  }
+}
+
+.glow-red {
+  animation: pulse-red 1.5s infinite alternate;
+}
+
+@keyframes flame-shake {
+  0% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.15) rotate(-3deg); }
+  50% { transform: scale(1.05) rotate(3deg); }
+  75% { transform: scale(1.2) rotate(-2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+.flame-anim {
+  animation: flame-shake 0.8s infinite ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

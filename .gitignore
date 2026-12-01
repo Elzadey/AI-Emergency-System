@@ -8,3 +8,6 @@ Crowd_Detection_and-Density/models/assets/
 **/.venv/
 **/venv/
 **/.DS_Store
+
+# Visual Studio temporary files
+.vs/

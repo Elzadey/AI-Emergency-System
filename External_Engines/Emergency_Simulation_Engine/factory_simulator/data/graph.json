@@ -1,0 +1,10 @@
+{
+  "nodes": [
+    {"id": "node_exit_west", "pos": [80, 500], "room_id": "outside", "is_outer_exit": true, "node_type": "outer_exit"},
+    {"id": "node_exit_north", "pos": [2500, 80], "room_id": "outside", "is_outer_exit": true, "node_type": "outer_exit"},
+    {"id": "node_exit_east", "pos": [4920, 500], "room_id": "outside", "is_outer_exit": true, "node_type": "outer_exit"},
+    {"id": "node_exit_south_dock", "pos": [4000, 2520], "room_id": "outside", "is_outer_exit": true, "node_type": "outer_exit"},
+    {"id": "node_exit_south_maint", "pos": [500, 2520], "room_id": "outside", "is_outer_exit": true, "node_type": "outer_exit"}
+  ],
+  "edges": []
+}

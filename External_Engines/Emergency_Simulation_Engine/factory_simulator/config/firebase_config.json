@@ -1,0 +1,8 @@
+{
+  "firebase_url": "https://honeywell-hackathon-default-rtdb.firebaseio.com",
+  "poll_interval_seconds": 1.0,
+  "enabled": true,
+  "default_esp32_device_id": "esp32_node_01",
+  "default_target_room": "room_mfg_a",
+  "default_target_pos": [800, 500]
+}
