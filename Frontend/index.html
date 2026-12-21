@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEGIS — Building Digital Twin</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header id="nav">
+    <div class="brand"><span class="logo">AEGIS</span><span class="sub">AI Emergency System</span></div>
+    <div class="building" id="buildingBadge">Loading building…</div>
+    <div id="globalControls" aria-label="Simulation display controls">
+      <span>Lighting</span>
+      <button type="button" data-light="day" class="active">Day</button>
+      <button type="button" data-light="artificial">Artificial</button>
+      <button type="button" data-light="night">Night</button>
+      <label for="simSpeed" title="Simulated seconds per real second">Speed</label>
+      <select id="simSpeed" aria-label="Simulation speed"><option value="0.5">0.5×</option><option value="0.7">0.7×</option><option value="1" selected>1×</option></select>
+      <label for="agentCount" title="Choose 50 to 300 people">Agents</label>
+      <input id="agentCount" type="number" min="50" max="300" step="10" value="100" aria-label="Number of agents" />
+      <button type="button" id="densityToggle" aria-pressed="false" title="Show approximate live density on the 2D floor plan; visual aid, not calibrated measurement">2D density</button>
+      <button type="button" id="aiToggle" aria-pressed="false" title="Run local YOLO person, fire and smoke detection on the focused live camera">YOLO: Off</button>
+      <button type="button" id="fireToggle" title="Start an FDS fire simulation using the IFC geometry of Room 1.010">Start FDS fire</button>
+      <button type="button" id="fireClear" hidden>Stop FDS</button>
+      <button type="button" id="runEvacuation" disabled>Run Evacuation</button>
+    </div>
+    <nav class="tabs">
+      <button id="tab3d" class="tab active">3D View</button>
+      <button id="tab2d" class="tab">2D View</button>
+      <button id="tabCams" class="tab">Cameras</button>
+      <button id="tabJps" class="tab">JuPedSim</button>
+      <button id="tabVal" class="tab">Validate</button>
+      <button id="simBtn" class="tab sim" aria-pressed="false" title="Start the live JuPedSim layer">Start Simulation</button>
+    </nav>
+  </header>
+
+  <dialog id="fdsDialog" class="fds-dialog">
+    <form method="dialog" id="fdsForm">
+      <div class="fds-head"><div><span class="tag">FDS · Room 1.010</span><h2>Actual IFC fire simulation</h2></div><button value="cancel" aria-label="Close">×</button></div>
+      <p id="fdsAudit" class="hint">Checking IFC geometry…</p>
+      <div class="fds-grid-info"><span>Burning: Room 1.010</span><span>Adjacent, non-burning: Room 1.013</span></div>
+      <p class="hint">Choose the operating state for every modeled IFC door. IFC geometry does not identify whether a door is operationally open or closed. Open removes its door assembly and leaves the IFC wall opening; closed includes the IFC door mesh.</p>
+      <label for="fdsDuration">Simulation duration (seconds)</label>
+      <input id="fdsDuration" type="number" min="1" max="600" value="60" />
+      <div id="fdsDoorStates" class="fds-door-list"></div>
+      <div class="fds-actions"><button type="button" id="fdsStart" class="primary">Validate geometry &amp; start FDS</button></div>
+      <div id="fdsRunStatus" class="fds-status" hidden></div>
+      <div id="fdsFiles" class="fds-files"></div>
+      <div class="fds-actions"><button type="button" id="fdsSmokeview" hidden>Open results in Smokeview on this PC</button><button type="button" id="fdsClose">Close</button></div>
+      <p class="hint">Smokeview opens as a Windows desktop application on the AEGIS host. The browser cannot launch it directly. FDS reference settings are used; this is not physically calibrated.</p>
+    </form>
+  </dialog>
+
+  <main>
+    <aside id="left">
+      <section id="panel3d">
+        <h3>Floors</h3>
+        <div id="floors3d" class="radio-list"></div>
+        <label class="check"><input type="checkbox" id="isolate" /> Isolate selected floor</label>
+        <p class="hint">Choosing a floor cuts the model above it so you can look inside.</p>
+        <label class="check"><input type="checkbox" id="showCams" checked /> Show CCTV cameras</label>
+        <label class="check" id="furnRow" hidden><input type="checkbox" id="showFurn" checked /> Show furniture (from IFC)</label>
+        <label class="check"><input type="checkbox" id="showVeg" checked /> Landscaping (trees &amp; shrubs)</label>
+        <button id="walkBtn" class="primary">Walk inside (first person)</button>
+        <button id="homeBtn">Reset camera</button>
+        <div class="zoom-control-row" aria-label="3D camera zoom controls">
+          <button id="zoomIn3d" type="button" title="Zoom in closer">＋ Zoom in</button>
+          <button id="zoomOut3d" type="button" title="Zoom out farther">− Zoom out</button>
+        </div>
+        <div class="group">
+          <h3>Round (patrol)</h3>
+          <select id="roundScope" disabled></select>
+          <button id="roundBtn" class="primary round" disabled title="Run: python Backend/tools/build_round.py">▶ Start round</button>
+          <label class="check"><input type="checkbox" id="roundDeco" checked /> Show exit pins &amp; walking route</label>
+          <label class="check"><input type="checkbox" id="roundRec" /> Record video automatically</label>
+          <p class="hint" id="roundNote"></p>
+        </div>
+        <div class="group" id="evacVisualization">
+          <h3>Evacuation visualization</h3>
+          <label>Agent color mode
+            <select id="agentColorMode"><option value="none">None</option><option value="exit">By exit</option><option value="speed">By speed</option></select>
+          </label>
+          <label>Show paths
+            <select id="showEvacPaths"><option value="highlighted">Highlighted only</option><option value="all">All, thin</option></select>
+          </label>
+          <label class="check"><input type="checkbox" id="showEvacMarkers" checked /> Show exits and assembly point</label>
+          <label class="check"><input type="checkbox" id="showSmokeCells" checked /> Show smoke cells</label>
+          <button type="button" id="clearHighlights">Clear highlights</button>
+          <div id="evacHighlightInfo" class="evac-highlight-info"><span class="hint">No people highlighted</span></div>
+        </div>
+        <div class="legend">
+          <b>Orbit:</b> left-drag · <b>Pan:</b> right-drag · <b>Zoom:</b> wheel · <b>Select:</b> click
+        </div>
+      </section>
+      <section id="panelCams" hidden>
+        <h3>Surveillance — floors</h3>
+        <div id="camFloors" class="floor-buttons"></div>
+        <div id="aiDashboard" class="group">
+          <h3>AI environment monitor</h3>
+          <div id="aiSafety" class="ai-safety">Waiting for a live camera</div>
+          <div id="aiSummary" class="hint">Turn on YOLO, then open a camera to start detection.</div>
+        </div>
+        <div class="group">
+          <h3>Show</h3>
+          <div class="seg" id="camFilter"><button data-f="all" class="active">All</button><button data-f="room">Rooms</button><button data-f="corridor">Corridors</button><button data-f="outdoor">Outdoor</button></div>
+          <label class="check"><input type="checkbox" id="camSmall" /> Include small rooms (&lt; 6 m²)</label>
+          <label class="check"><input type="checkbox" id="camCycle" /> Auto-cycle pages (8 s)</label>
+        </div>
+        <div class="group">
+          <h3>Grid &amp; speed</h3>
+          <select id="camLayout"><option value="2x2">2 × 2 (4 cameras)</option><option value="3x3">3 × 3 (9)</option><option value="4x3" selected>4 × 3 (12)</option><option value="4x4">4 × 4 (16)</option></select>
+        </div>
+        <p class="hint">Fixed cameras: they do not move or pan. Click a camera to enlarge it. Live or replayed people appear when they are inside a camera's field of view.</p>
+      </section>
+      <section id="panelVal" hidden>
+        <h3>Phase 2.2 — Review doors &amp; stairs</h3>
+        <div id="valSummary" class="hint"></div><div id="valSaved" class="saved"></div>
+        <h3 style="margin-top:14px">Floor</h3><div id="valFloors" class="floor-buttons"></div>
+        <h3 style="margin-top:14px">Show</h3>
+        <select id="valKind"><option value="all">Doors + stairs</option><option value="door">Doors only</option><option value="stair">Stairs only</option></select>
+        <label class="check"><input type="checkbox" id="valTodo" /> Only items still to review</label>
+        <h3 style="margin-top:14px">Missing something?</h3>
+        <button id="valAddDoor">+ Add missing door</button><button id="valAddStair">+ Add missing stair</button><p class="hint" id="valAddHint"></p>
+        <button id="valBulk" title="Marks every door of this floor that you have not reviewed yet as Regular door">All unreviewed doors on this floor = Regular</button>
+        <h3 style="margin-top:14px">Items on this floor</h3><div id="valList" class="vlist"></div>
+        <h3 style="margin-top:14px">Confirm the real floors</h3><div id="valFloorCheck"></div>
+        <div class="legend"><span class="dot" style="background:#f0c24b"></span>to review <span class="dot" style="background:#5b7fa6"></span>regular <span class="dot" style="background:#d63a2f"></span>escape stair door / stair <span class="dot" style="background:#8e1b14"></span>escape street exit <span class="dot" style="background:#1d6fd8"></span>main entrance <span class="dot" style="background:#1f9d55"></span>regular stair <span class="dot" style="background:#e0a100"></span>unsaved</div>
+      </section>
+      <section id="panel2d" hidden>
+        <h3>Select floor</h3>
+        <div id="floors2d" class="floor-buttons"></div>
+        <p class="hint" id="planStats"></p>
+        <label class="check"><input type="checkbox" id="showRooms" checked /> Show rooms</label>
+        <label class="check"><input type="checkbox" id="showMinor" checked /> Show railings / mullions</label>
+        <button id="fitBtn">Fit to screen</button>
+        <div class="legend"><b>Pan:</b> drag · <b>Zoom:</b> wheel · <b>Select:</b> click</div>
+      </section>
+      <section id="panelJps" hidden>
+        <h3>JuPedSim Web</h3>
+        <p class="hint">Open the local JuPedSim platform inside AEGIS. Your AEGIS 3D model, cameras, YOLO and simulation controls remain available in their own tabs.</p>
+        <button id="jpsDownload" class="primary">Download original building IFC (253 MB)</button>
+        <a class="jps-open" href="http://localhost:8080/draw" target="_blank" rel="noopener">Open JuPedSim in a new tab</a>
+        <p class="hint">After downloading, drag the IFC file from your Downloads folder onto the JuPedSim canvas. JuPedSim Web accepts IFC building imports.</p>
+      </section>
+    </aside>
+
+    <section id="stage">
+      <div id="view3d" class="view"></div>
+      <div id="simHud" hidden><span id="simStatus">Starting simulation…</span><span id="simMetrics">t 0:00 · 1.00× · 0 FPS</span><span id="evacRunHud" hidden></span><button id="evacPause" hidden>Pause</button><button id="evacRestart" hidden>Restart</button><button id="simStop" class="danger">Stop</button></div>
+      <div id="viewVal" class="view" hidden><canvas id="valPlan"></canvas><div id="valScale" class="scalebar"></div></div>
+      <div id="view2d" class="view" hidden><canvas id="plan"></canvas><div id="scaleBar"></div></div>
+      <div id="viewCams" class="view" hidden>
+        <div id="camHost"></div>
+        <div id="camGrid"></div>
+        <div id="camBar"><button id="camPrev">◀</button><span id="camPage"></span><button id="camNext">▶</button></div>
+      </div>
+      <div id="viewJps" class="view" hidden>
+        <iframe id="jpsFrame" title="Local JuPedSim Web" src="http://localhost:8080/draw" allow="fullscreen"></iframe>
+      </div>
+      <div id="tourHud" hidden>
+        <div class="tourTop"><span id="tourTitle"></span><span id="tourEta"></span></div>
+        <div id="tourCap"></div>
+        <div class="bar tourBar"><i id="tourBar"></i></div>
+        <div class="tourBtns">
+          <button id="tPrev" title="Previous stop (P)">⏮</button><button id="tPause" title="Pause / resume (Space)">⏸ Pause</button><button id="tNext" title="Next stop (N)">⏭</button>
+          <button id="tSeg" title="Skip to next area">⇥ Next area</button>
+          <select id="tSpeed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select>
+          <button id="tRec" title="Record the 3D picture to a .webm file">● Record</button>
+          <button id="tClean" title="Hide / show the side panels (H)">UI</button>
+          <button id="tFull" title="Full screen">⛶</button>
+          <button id="tStop" class="danger" title="Stop (Esc)">■ Stop</button>
+        </div>
+      </div>
+      <div id="fade"></div>
+      <div id="walkHud" hidden>
+        <div><div><b>First-person</b> — W A S D move · mouse look · Shift run · Esc releases mouse</div><div id="here"></div></div>
+        <button id="exitWalk">Exit walk mode</button>
+      </div>
+      <div id="mini" hidden>
+        <div id="miniTabs"></div>
+        <canvas id="miniCv"></canvas>
+        <div class="miniNote"><button id="miniMode">Overview</button> Click the map to teleport there</div>
+      </div>
+      <div id="lockHint" hidden>Click to capture the mouse and walk</div>
+      <div id="overlay"><div class="spinner"></div><div id="overlayText">Loading…</div><div class="bar"><i id="overlayBar"></i></div></div>
+      <div id="errorBox" hidden><h3>Something went wrong</h3><p id="errorText"></p><button id="retryBtn" class="primary">Retry</button></div>
+    </section>
+
+    <aside id="right">
+      <h3>Details</h3>
+      <div id="info"><p class="hint">Click a room or element in the 2D plan or the 3D model.</p></div>
+    </aside>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "updated": "2026-12-14T10:06:35+00:00",
+ "exits": {},
+ "stairs": {},
+ "floors": {
+  "floor-1": {
+   "confirmed": true
+  },
+  "floor-4": {
+   "confirmed": false
+  },
+  "floor-3": {
+   "confirmed": false
+  },
+  "floor-2": {
+   "confirmed": false
+  }
+ }
+}

@@ -1,0 +1,1308 @@
+{
+ "version": 2,
+ "updated": "2026-12-17T16:28:11+00:00",
+ "policy": {
+  "exit_priority": [
+   [
+    "escape_exit",
+    "escape_stair_door"
+   ],
+   [
+    "main_entrance"
+   ]
+  ],
+  "note": "Emergency: everybody heads for the escape stairs / their street exit first (priority 1); the main entrance is priority 2."
+ },
+ "doors": {
+  "13das2F097pwj3AVI8Ji2v": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$o": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$q": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$p": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$r": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$s": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$t": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$8": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRh$9": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRhz0": {
+   "type": "normal",
+   "note": ""
+  },
+  "35l1CNWtj2rBJqDbGeQHR$": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRhu0": {
+   "type": "normal",
+   "note": ""
+  },
+  "0buskoUljESunG17siqCHG": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRhy_": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiCfu": {
+   "type": "main_entrance",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji1V": {
+   "type": "normal",
+   "note": ""
+  },
+  "2pnZpc8p5Ed8PJW1JPd3D4": {
+   "type": "main_entrance",
+   "note": ""
+  },
+  "0buskoUljESunG17siqFJj": {
+   "type": "normal",
+   "note": ""
+  },
+  "0buskoUljESunG17siqFGe": {
+   "type": "normal",
+   "note": ""
+  },
+  "3_YUaxPLz0DBzQSljF1BIK": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRi0j": {
+   "type": "normal",
+   "note": ""
+  },
+  "2_sNp4CaXAjxbEiKyFNzAy": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1V": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4gn": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1U": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji0B": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji7o": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRi3u": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRi3t": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFxR": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFq$": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFsZ": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5D1t": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5D6T": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji3Z": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8JiDt": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8JiE1": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji6i": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji5s": {
+   "type": "normal",
+   "note": ""
+  },
+  "13das2F097pwj3AVI8Ji4a": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5D5G": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5DVA": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5DOW": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRi3a": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRhrs": {
+   "type": "normal",
+   "note": "fixed: joins hall room-1-154 to the open courtyard room-1-140 (no stair behind it, not a street exit)"
+  },
+  "2nm530nnHCO8dn$cnuJFvH": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFqR": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFrB": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5D44": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5D4u": {
+   "type": "normal",
+   "note": ""
+  },
+  "0buskoUljESunG17siqFGQ": {
+   "type": "normal",
+   "note": ""
+  },
+  "0buskoUljESunG17siqF0q": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRi0l": {
+   "type": "normal",
+   "note": ""
+  },
+  "0eaEbGEP17u965olyRRi0y": {
+   "type": "normal",
+   "note": ""
+  },
+  "38LZrVAFn4299Cih_V$IXe": {
+   "type": "escape_exit",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4g$": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4gm": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4g_": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4gz": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4gy": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4gx": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4n0": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1H": {
+   "type": "normal",
+   "note": ""
+  },
+  "0buskoUljESunG17siqFG6": {
+   "type": "normal",
+   "note": ""
+  },
+  "36JboCQrj63giWc8Glp4go": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1P": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1G": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1j": {
+   "type": "normal",
+   "note": ""
+  },
+  "2iaY49XNj3uwCYVE2M_iCU": {
+   "type": "normal",
+   "note": ""
+  },
+  "3_YUaxPLz0DBzQSljF1BJA": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5Agi": {
+   "type": "normal",
+   "note": ""
+  },
+  "1SY_ToJvr0WxvhL$J_b3KO": {
+   "type": "escape_exit",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFpd": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFtj": {
+   "type": "normal",
+   "note": ""
+  },
+  "1SY_ToJvr0WxvhL$J_b3NI": {
+   "type": "escape_exit",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1T": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1S": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1J": {
+   "type": "escape_stair_door",
+   "note": "fixed: only door of the stair-19 compartment (floor-1 compartment also holds the escape street exit)"
+  },
+  "36JboCQrj63giWc8Glp4q4": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1l": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pm_": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU3": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU2": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU5": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU4": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF$v": {
+   "type": "normal",
+   "note": ""
+  },
+  "3RANq0Ovb9IxK84Kr6zzor": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFiF": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFuP": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9p": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9m": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9o": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Ymw_WSCz8mAW9fz7P9tIy": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1Q": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF16": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF6d": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF6c": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1I": {
+   "type": "escape_exit",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1e": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1i": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1f": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1h": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1g": {
+   "type": "normal",
+   "note": ""
+  },
+  "0NJtcDOV18Wg4JnmHDksKK": {
+   "type": "normal",
+   "note": ""
+  },
+  "0NJtcDOV18Wg4JnmHDksOK": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHH": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHG": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHN": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHM": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5Cyr": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5Czf": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1R": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF15": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF17": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF14": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1L": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1K": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1N": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1yTP": {
+   "type": "normal",
+   "note": ""
+  },
+  "0NJtcDOV18Wg4JnmHDks8J": {
+   "type": "normal",
+   "note": ""
+  },
+  "0NJtcDOV18Wg4JnmHDksRM": {
+   "type": "normal",
+   "note": ""
+  },
+  "0NJtcDOV18Wg4JnmHDksOL": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHS": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHT": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHU": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivHV": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5C$x": {
+   "type": "normal",
+   "note": ""
+  },
+  "1iOblGkCj6Fh4oPUBsivRf": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5Cz9": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1O": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF6u": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF6w": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF6_": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF1M": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZlNi": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1yOX": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1yPh": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pxh": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pxa": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pbV": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5C$9": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5Cve": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5CbJ": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF12": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nBsxwdAH8OQpSciLcuF6$": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5ETl": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5ESB": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EJT": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pdk": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pd9": {
+   "type": "normal",
+   "note": ""
+  },
+  "1kKv105pX5UQqkRNoBxgOD": {
+   "type": "normal",
+   "note": ""
+  },
+  "1kKv105pX5UQqkRNoBxgMG": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pxg": {
+   "type": "normal",
+   "note": ""
+  },
+  "3chj9jNhD6AfkeKtPW1pxd": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5CaH": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5CWd": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EUr": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EJj": {
+   "type": "normal",
+   "note": ""
+  },
+  "1SY_ToJvr0WxvhL$J_b3LM": {
+   "type": "main_entrance",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZlEo": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZlHs": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZl9C": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZlJU": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZlGa": {
+   "type": "normal",
+   "note": ""
+  },
+  "1Czoaic9b4uOWpmHWEZlJP": {
+   "type": "normal",
+   "note": ""
+  },
+  "1kKv105pX5UQqkRNoBxgUh": {
+   "type": "normal",
+   "note": ""
+  },
+  "1kKv105pX5UQqkRNoBxgMA": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EIF": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EIl": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5ENT": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEop": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEoo": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEor": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEoq": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEos": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEot": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EGD": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5EKj": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEoe": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5ELR": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfMEof": {
+   "type": "normal",
+   "note": ""
+  },
+  "0NJtcDOV18Wg4JnmHDks_$": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFkV": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5FhT": {
+   "type": "normal",
+   "note": ""
+  },
+  "2cEjpNyNf91ge4NYNc5F5B": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$JFvveFD9Kh7AZSUGPJyK": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF2_": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFzV": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF2O": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF0u": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFfJ": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VepI7NlHFu8bobWnfME$E": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF_7": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU1": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZUU": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZUV": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZUS": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU7": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF0G": {
+   "type": "normal",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJF6i": {
+   "type": "normal",
+   "note": ""
+  },
+  "3XtRV1JLH6xQ33IxtrJmhQ": {
+   "type": "escape_exit",
+   "note": ""
+  },
+  "2nm530nnHCO8dn$cnuJFjv": {
+   "type": "normal",
+   "note": ""
+  },
+  "11eutqG593lAKvCwcS5ZU0": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9j": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9i": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9l": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9a": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs41": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9n": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs40": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs9s": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs4B": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5t": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs47": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs46": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5z": {
+   "type": "escape_stair_door",
+   "note": "fixed: only door of the stair-19 compartment (floor-1 compartment also holds the escape street exit)"
+  },
+  "2VQzha1550OAjvL0_AYs9W": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5n": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgK": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFhB": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs44": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs48": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5D": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5C": {
+   "type": "normal",
+   "note": "fixed: not part of any stair compartment (9 m from stair-19, rooms 2-034/043/044)"
+  },
+  "2VQzha1550OAjvL0_AYs5w": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5s": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5x": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5r": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5q": {
+   "type": "normal",
+   "note": ""
+  },
+  "2iaY49XNj3uwCYVE2M_iSC": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFsA": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFsK": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs45": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs4F": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs49": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs4E": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5$": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5_": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5v": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFsh": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFsB": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFsL": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs4A": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5E": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs58": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs54": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs5u": {
+   "type": "normal",
+   "note": ""
+  },
+  "2iaY49XNj3uwCYVE2M_iSD": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgi": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgN": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgJ": {
+   "type": "normal",
+   "note": "fixed: door of stair-17 compartment; stair-17 ends inside the ground-floor lobby (no street exit) => regular stair"
+  },
+  "2VQzha1550OAjvL0_AYs4C": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYs55": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgb": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgW": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgj": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFge": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFfk": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFfe": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFfj": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFfN": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgc": {
+   "type": "normal",
+   "note": ""
+  },
+  "3$ILunOT13Mv5edHVCiFgX": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBaS": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBbL": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBg2": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBgO": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBgY": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBg3": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBgP": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBaa": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBaZ": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBaV": {
+   "type": "normal",
+   "note": "fixed: door of stair-17 compartment; stair-17 ends inside the ground-floor lobby (no street exit) => regular stair"
+  },
+  "2VQzha1550OAjvL0_AYBaj": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBae": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBab": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBaW": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBbA": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBb0": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBb5": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBb3": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBao": {
+   "type": "normal",
+   "note": ""
+  },
+  "2VQzha1550OAjvL0_AYBaf": {
+   "type": "normal",
+   "note": ""
+  },
+  "MAN-D-001": {
+   "type": "escape_stair_door",
+   "note": "ASSUMED / added: stair-19 compartment room-3-022 has no door in the IFC extraction, but the door exists at this xy on floors 1-2 and this point is 0.06 m from the room-3-022 wall. Please verify."
+  }
+ },
+ "stairs": {
+  "stair-04": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-19": {
+   "type": "escape",
+   "connects_floors": [
+    "floor-1",
+    "floor-2",
+    "floor-3"
+   ],
+   "note": ""
+  },
+  "stair-17": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1",
+    "floor-2",
+    "floor-3"
+   ],
+   "note": ""
+  },
+  "stair-01": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-02": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-03": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-05": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-06": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-07": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": "fixed: within-floor steps inside hall room-1-154 (no enclosure, no street exit, <=2.1 m high)"
+  },
+  "stair-08": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-09": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": ""
+  },
+  "stair-10": {
+   "type": "ignore",
+   "connects_floors": [],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-11": {
+   "type": "ignore",
+   "connects_floors": [],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-12": {
+   "type": "ignore",
+   "connects_floors": [],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-13": {
+   "type": "ignore",
+   "connects_floors": [],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-14": {
+   "type": "ignore",
+   "connects_floors": [],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-15": {
+   "type": "ignore",
+   "connects_floors": [],
+   "note": "fixed: exterior entrance/exit steps (z -0.7..0) 3.4-3.5 m outside a main/escape exit door; not a floor-connecting stair"
+  },
+  "stair-16": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1"
+   ],
+   "note": "fixed: within-floor steps inside hall room-1-154 (no enclosure, no street exit, <=2.1 m high)"
+  },
+  "stair-18": {
+   "type": "regular",
+   "connects_floors": [
+    "floor-1",
+    "floor-2",
+    "floor-3"
+   ],
+   "note": ""
+  }
+ },
+ "manual": [
+  {
+   "id": "MAN-D-001",
+   "kind": "door",
+   "floor": "floor-3",
+   "position": [
+    -13.146,
+    -16.73
+   ]
+  }
+ ],
+ "floors": {
+  "floor-1": {
+   "confirmed": true
+  },
+  "floor-2": {
+   "confirmed": true
+  },
+  "floor-3": {
+   "confirmed": true
+  },
+  "floor-4": {
+   "confirmed": false
+  }
+ }
+}

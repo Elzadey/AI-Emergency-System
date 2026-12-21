@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "updated": "2026-12-14T10:06:10+00:00",
+ "exits": {
+  "ENT-02": {
+   "type": "emergency_exit"
+  }
+ },
+ "stairs": {},
+ "floors": {
+  "floor-1": {
+   "confirmed": true
+  },
+  "floor-4": {
+   "confirmed": false
+  },
+  "floor-3": {
+   "confirmed": false
+  },
+  "floor-2": {
+   "confirmed": false
+  }
+ }
+}

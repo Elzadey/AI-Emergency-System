@@ -1,0 +1,173 @@
+{
+  "schema": "IFC2X3",
+  "counts": {
+    "IfcBuildingElementProxy": 519,
+    "IfcColumn": 230,
+    "IfcCovering": 15,
+    "IfcCurtainWall": 31,
+    "IfcDoor": 284,
+    "IfcMember": 1604,
+    "IfcPlate": 580,
+    "IfcRailing": 120,
+    "IfcRamp": 7,
+    "IfcRampFlight": 7,
+    "IfcRoof": 4,
+    "IfcSlab": 114,
+    "IfcStair": 27,
+    "IfcStairFlight": 36,
+    "IfcWall": 271,
+    "IfcWallStandardCase": 948,
+    "IfcWindow": 188,
+    "IfcFlowTerminal": 318,
+    "IfcOpeningElement": 2448,
+    "IfcFurnishingElement": 1394,
+    "IfcDistributionPort": 78,
+    "IfcBuilding": 1,
+    "IfcBuildingStorey": 8,
+    "IfcSite": 1
+  },
+  "storeys": [
+    {
+      "id": "31blIuzlP61xrgsXtdW_nC",
+      "name": "L7",
+      "elevation": -0.7499999999999998,
+      "contains": {
+        "IfcWallStandardCase": 254,
+        "IfcRailing": 60,
+        "IfcWall": 35,
+        "IfcSlab": 73,
+        "IfcBuildingElementProxy": 101,
+        "IfcFurnishingElement": 29,
+        "IfcFlowTerminal": 8,
+        "IfcOpeningElement": 2,
+        "IfcCovering": 1,
+        "IfcColumn": 2
+      },
+      "rooms": []
+    },
+    {
+      "id": "31blIuzlP61xrgsXtdWyTY",
+      "name": "L6",
+      "elevation": -0.6000000000000006,
+      "contains": {
+        "IfcWallStandardCase": 247,
+        "IfcMember": 1512,
+        "IfcOpeningElement": 175,
+        "IfcPlate": 548,
+        "IfcSlab": 15,
+        "IfcWall": 30,
+        "IfcStairFlight": 7,
+        "IfcWindow": 112,
+        "IfcRamp": 6,
+        "IfcStair": 7,
+        "IfcDoor": 32,
+        "IfcCurtainWall": 26,
+        "IfcFurnishingElement": 7,
+        "IfcRailing": 29,
+        "IfcRampFlight": 6,
+        "IfcBuildingElementProxy": 6,
+        "IfcRoof": 4
+      },
+      "rooms": []
+    },
+    {
+      "id": "31blIuzlP61xrgsXtdWyRb",
+      "name": "L5",
+      "elevation": -0.4500000000000003,
+      "contains": {
+        "IfcWall": 171,
+        "IfcFurnishingElement": 20,
+        "IfcRailing": 2,
+        "IfcRamp": 1,
+        "IfcRampFlight": 1
+      },
+      "rooms": []
+    },
+    {
+      "id": "2JF4e6axWHqu3u0C1FZlmi",
+      "name": "L1",
+      "elevation": 0.0,
+      "contains": {
+        "IfcFurnishingElement": 1121,
+        "IfcOpeningElement": 2073,
+        "IfcDoor": 201,
+        "IfcFlowTerminal": 191,
+        "IfcBuildingElementProxy": 275,
+        "IfcWallStandardCase": 281,
+        "IfcColumn": 173,
+        "IfcWall": 23,
+        "IfcWindow": 127,
+        "IfcMember": 92,
+        "IfcSlab": 14,
+        "IfcCovering": 5,
+        "IfcPlate": 32,
+        "IfcRailing": 23,
+        "IfcStair": 14,
+        "IfcStairFlight": 17,
+        "IfcCurtainWall": 5
+      },
+      "rooms": []
+    },
+    {
+      "id": "1ZGO8hrFCHqw0v0026FpFv",
+      "name": "L2",
+      "elevation": 2.9999999999999996,
+      "contains": {
+        "IfcWallStandardCase": 103,
+        "IfcFlowTerminal": 92,
+        "IfcBuildingElementProxy": 98,
+        "IfcDoor": 63,
+        "IfcOpeningElement": 144,
+        "IfcWindow": 44,
+        "IfcFurnishingElement": 157,
+        "IfcColumn": 41,
+        "IfcStair": 4,
+        "IfcWall": 9,
+        "IfcSlab": 7,
+        "IfcCovering": 6,
+        "IfcRailing": 4,
+        "IfcStairFlight": 8
+      },
+      "rooms": []
+    },
+    {
+      "id": "1kKv105pX5UQqkRNoBxjTl",
+      "name": "L3",
+      "elevation": 4.000000000002556,
+      "contains": {},
+      "rooms": []
+    },
+    {
+      "id": "1kKv105pX5UQqkRNoBxjSm",
+      "name": "L4",
+      "elevation": 6.0000000000025535,
+      "contains": {
+        "IfcDoor": 20,
+        "IfcWallStandardCase": 57,
+        "IfcFurnishingElement": 60,
+        "IfcOpeningElement": 54,
+        "IfcCovering": 3,
+        "IfcBuildingElementProxy": 39,
+        "IfcFlowTerminal": 27,
+        "IfcWindow": 18,
+        "IfcColumn": 14,
+        "IfcSlab": 3,
+        "IfcRailing": 2,
+        "IfcWall": 3,
+        "IfcStair": 2,
+        "IfcStairFlight": 4
+      },
+      "rooms": []
+    },
+    {
+      "id": "1UfaPfe9D5kwZ2p8VuCmui",
+      "name": "L8",
+      "elevation": 9.000000000002554,
+      "contains": {
+        "IfcWallStandardCase": 6,
+        "IfcSlab": 2
+      },
+      "rooms": []
+    }
+  ]
+}

@@ -1,13 +1,105 @@
-Classification/data/
-Classification/download_dataset/
-Fire-and-Smoke-Detection/datasets/
+﻿# Python environments and cache
+.venv/
+.venv_*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+Frontend/node_modules/
+Frontend/dist/
+dist/
+
+# Datasets and generated data
+*Classification/data/
+*Fire-and-Smoke-Detection/datasets/
+*.csv
+*.parquet
+*.db
+*.sqlite
+Backend/data/aegis.db
+Backend/data/*.db
+Backend/data/building/geometry_cache.pkl
+
+# Third-party engine build files
+External_Engines/**/third-party/
+External_Engines/**/build/
+External_Engines/**/target/
+
+# Model weights and generated model files
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.onnx
+*.weights
+
+# Large media and archives
+*.mp4
+*.avi
+*.mov
+*.zip
+*.7z
+*.rvt
+*.glb
+
+# Large executables
+*.exe
+
+# Images - do not upload new image assets
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tiff
+
+# Preserve existing agent assets if needed
+!Frontend/public/agents3d/
+!Frontend/public/agents3d/*.glb
+
+# Secrets and credentials
+.env
+.env.*
+*.env
+*firebase*.json
+*serviceAccount*.json
+
+# Backups and temporary files
+_inspect/
+AEGIS_backup*/
+*.log
+*.tmp
+*.bak
+# Generated simulation outputs
+Backend/data/fds_runs/
+# Large 3D agent assets
+Frontend/public/agents3d/
+Frontend/public/agents3d_web/
+# Local datasets and temporary files
 Crowd_Detection_and-Density/models/assets/
+*.bak_fire
+.DS_Store
 
-**/.ipynb_checkpoints/
-**/__pycache__/
-**/.venv/
-**/venv/
-**/.DS_Store
-
-# Visual Studio temporary files
+# IDE files
 .vs/
+# Generated data and backups
+Backend/data/evac_runs/
+Backend/data/building/*backup*.json
+Backend/data/building/furniture_cache.pkl
+*.bak
+*.bak-*
+*.db-shm
+*.db-wal
+**/.ipynb_checkpoints/
+# Generated FDS outputs
+External_Engines/Fire_Smoke_Simulation_Engine/Utilities/Structural_Interaction/fds2ftmi/examples/simple_panel_fire/*.out
+External_Engines/Fire_Smoke_Simulation_Engine/Utilities/Structural_Interaction/fds2ftmi/examples/simple_panel_fire/*.smv
+External_Engines/Fire_Smoke_Simulation_Engine/Utilities/Structural_Interaction/fds2ftmi/examples/simple_panel_fire/*.bf*
+External_Engines/Fire_Smoke_Simulation_Engine/Utilities/Structural_Interaction/fds2ftmi/examples/simple_panel_fire/*.s3d*
+.DS_Store
+
+Building/*.ifc
